@@ -1,0 +1,2119 @@
+{
+ "version": "2026-27",
+ "board": "CBSE",
+ "class": 8,
+ "note": "Chapters follow the new NCERT Grade 8 textbooks (Ganita Prakash, Curiosity, Exploring Society: India and Beyond, Poorvi, Malhar, Deepakam). Entries with \"verify\": true should be checked against the official NCERT PDF (ncert.nic.in/textbook.php).",
+ "examPatterns": {
+  "mock": {
+   "title": "Full Mock Exam",
+   "totalMarks": 80,
+   "durationMin": 180,
+   "sections": [
+    {
+     "name": "Section A",
+     "info": "Objective (MCQ, Assertion-Reason, Fill-in, True/False) — 1 mark each",
+     "types": [
+      "mcq",
+      "ar",
+      "fib",
+      "tf"
+     ],
+     "count": 20,
+     "marks": 1
+    },
+    {
+     "name": "Section B",
+     "info": "Very short / short answer — 2 marks each",
+     "types": [
+      "vsa",
+      "sa",
+      "num",
+      "match"
+     ],
+     "count": 5,
+     "marks": 2
+    },
+    {
+     "name": "Section C",
+     "info": "Short answer — 3 marks each",
+     "types": [
+      "sa",
+      "num",
+      "map"
+     ],
+     "count": 6,
+     "marks": 3
+    },
+    {
+     "name": "Section D",
+     "info": "Long answer — 5 marks each",
+     "types": [
+      "la"
+     ],
+     "count": 4,
+     "marks": 5
+    },
+    {
+     "name": "Section E",
+     "info": "Case / source-based — 4 marks each",
+     "types": [
+      "case"
+     ],
+     "count": 3,
+     "marks": 4
+    }
+   ]
+  },
+  "periodic": {
+   "title": "Periodic Test",
+   "totalMarks": 40,
+   "durationMin": 90,
+   "sections": [
+    {
+     "name": "Section A",
+     "info": "Objective — 1 mark each",
+     "types": [
+      "mcq",
+      "ar",
+      "fib",
+      "tf"
+     ],
+     "count": 10,
+     "marks": 1
+    },
+    {
+     "name": "Section B",
+     "info": "Short answer — 2 marks each",
+     "types": [
+      "vsa",
+      "sa",
+      "num",
+      "match"
+     ],
+     "count": 4,
+     "marks": 2
+    },
+    {
+     "name": "Section C",
+     "info": "Short answer — 3 marks each",
+     "types": [
+      "sa",
+      "num",
+      "map"
+     ],
+     "count": 3,
+     "marks": 3
+    },
+    {
+     "name": "Section D",
+     "info": "Long answer — 5 marks",
+     "types": [
+      "la"
+     ],
+     "count": 1,
+     "marks": 5
+    },
+    {
+     "name": "Section E",
+     "info": "Case-based — 4 marks",
+     "types": [
+      "case"
+     ],
+     "count": 1,
+     "marks": 4
+    }
+   ]
+  }
+ },
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathematics",
+   "icon": "➗",
+   "color": "#4f7cff",
+   "books": [
+    {
+     "id": "gp1",
+     "title": "Ganita Prakash — Part 1"
+    },
+    {
+     "id": "gp2",
+     "title": "Ganita Prakash — Part 2"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "m1-01",
+     "book": "gp1",
+     "no": 1,
+     "title": "A Square and A Cube",
+     "topics": [
+      "Perfect squares",
+      "Square roots",
+      "Perfect cubes",
+      "Cube roots",
+      "Patterns in squares"
+     ],
+     "summary": "Squares and cubes of numbers, their patterns, and finding square and cube roots by prime factorisation and estimation.",
+     "keyPoints": [
+      "Perfect square :: a number that is n × n for some whole number n, e.g. 49 = 7²",
+      "Unit digits of squares :: a perfect square never ends in 2, 3, 7 or 8",
+      "Sum of first n odd numbers :: equals n², e.g. 1+3+5+7 = 16",
+      "Perfect cube :: a number that is n × n × n, e.g. 125 = 5³",
+      "Square root by prime factorisation :: pair up equal prime factors and take one from each pair",
+      "Cube root by prime factorisation :: group equal prime factors in threes and take one from each group",
+      "Hardy–Ramanujan number :: 1729 = 1³ + 12³ = 9³ + 10³"
+     ]
+    },
+    {
+     "id": "m1-02",
+     "book": "gp1",
+     "no": 2,
+     "title": "Power Play",
+     "topics": [
+      "Exponents",
+      "Laws of exponents",
+      "Negative exponents",
+      "Scientific notation",
+      "Large numbers"
+     ],
+     "summary": "Using exponents to write repeated multiplication, the laws of exponents, negative exponents and writing very large or small numbers in scientific notation.",
+     "keyPoints": [
+      "aᵐ × aⁿ :: aᵐ⁺ⁿ",
+      "aᵐ ÷ aⁿ :: aᵐ⁻ⁿ",
+      "(aᵐ)ⁿ :: aᵐⁿ",
+      "a⁰ :: 1 (for a ≠ 0)",
+      "a⁻ⁿ :: 1/aⁿ",
+      "Scientific notation :: x × 10ⁿ where 1 ≤ x < 10",
+      "Doubling :: folding a paper n times gives 2ⁿ layers"
+     ]
+    },
+    {
+     "id": "m1-03",
+     "book": "gp1",
+     "no": 3,
+     "title": "A Story of Numbers",
+     "topics": [
+      "Counting systems",
+      "Place value",
+      "Number systems of ancient civilisations",
+      "Base systems"
+     ],
+     "summary": "How humans developed ways of counting and recording numbers — tally marks, Egyptian, Roman, Mesopotamian base-60 and the Indian place-value system with zero.",
+     "keyPoints": [
+      "Place-value system :: the value of a digit depends on its position",
+      "Indian number system :: base-10 place value with zero, later spread worldwide as Hindu–Arabic numerals",
+      "Mesopotamian system :: base 60 — survives in 60 minutes and 60 seconds",
+      "Roman numerals :: I, V, X, L, C, D, M — no zero, not place-value",
+      "Base-2 (binary) :: uses only digits 0 and 1",
+      "Zero :: Brahmagupta (628 CE) gave rules for calculating with zero"
+     ]
+    },
+    {
+     "id": "m1-04",
+     "book": "gp1",
+     "no": 4,
+     "title": "Quadrilaterals",
+     "topics": [
+      "Types of quadrilaterals",
+      "Properties of parallelogram",
+      "Rectangle, rhombus, square",
+      "Angle sum property",
+      "Diagonals"
+     ],
+     "summary": "Properties of special quadrilaterals — sides, angles and diagonals of parallelograms, rectangles, rhombuses, squares, kites and trapeziums.",
+     "keyPoints": [
+      "Angle sum of a quadrilateral :: 360°",
+      "Parallelogram :: opposite sides parallel and equal; opposite angles equal; diagonals bisect each other",
+      "Rectangle :: parallelogram with all angles 90°; diagonals are equal",
+      "Rhombus :: parallelogram with all sides equal; diagonals are perpendicular bisectors",
+      "Square :: rectangle and rhombus at the same time",
+      "Kite :: two pairs of equal adjacent sides; one diagonal is perpendicular bisector of the other",
+      "Trapezium :: exactly one pair of parallel sides",
+      "Adjacent angles of a parallelogram :: add up to 180°"
+     ]
+    },
+    {
+     "id": "m1-05",
+     "book": "gp1",
+     "no": 5,
+     "title": "Number Play",
+     "topics": [
+      "Divisibility rules",
+      "Digit sums",
+      "Even and odd",
+      "Number puzzles",
+      "Patterns"
+     ],
+     "summary": "Exploring properties of numbers: divisibility tests, parity, digital roots, and logical number puzzles.",
+     "keyPoints": [
+      "Divisible by 3 :: sum of digits divisible by 3",
+      "Divisible by 9 :: sum of digits divisible by 9",
+      "Divisible by 4 :: number formed by last two digits divisible by 4",
+      "Divisible by 8 :: number formed by last three digits divisible by 8",
+      "Divisible by 11 :: difference of sums of alternate digits is 0 or a multiple of 11",
+      "Even + odd :: always odd",
+      "Digital root :: repeatedly add digits until one digit remains"
+     ]
+    },
+    {
+     "id": "m1-06",
+     "book": "gp1",
+     "no": 6,
+     "title": "We Distribute, Yet Things Multiply",
+     "topics": [
+      "Distributive property",
+      "Multiplying expressions",
+      "Algebraic identities",
+      "Using identities for mental maths"
+     ],
+     "summary": "Using the distributive property to multiply algebraic expressions and deriving the standard identities used for quick calculation.",
+     "keyPoints": [
+      "(a + b)² :: a² + 2ab + b²",
+      "(a − b)² :: a² − 2ab + b²",
+      "(a + b)(a − b) :: a² − b²",
+      "(x + a)(x + b) :: x² + (a + b)x + ab",
+      "Distributive property :: a(b + c) = ab + ac",
+      "Quick square :: 103² = (100 + 3)² = 10609"
+     ]
+    },
+    {
+     "id": "m1-07",
+     "book": "gp1",
+     "no": 7,
+     "title": "Proportional Reasoning-1",
+     "topics": [
+      "Ratios",
+      "Proportion",
+      "Unitary method",
+      "Scaling"
+     ],
+     "summary": "Comparing quantities with ratios, checking proportionality, and solving problems by the unitary method and scaling.",
+     "keyPoints": [
+      "Ratio a : b :: compares two quantities of the same kind",
+      "Proportion :: a : b = c : d, i.e. ad = bc",
+      "Direct proportion :: x/y stays constant",
+      "Unitary method :: find value of one unit first, then multiply",
+      "Simplest form of a ratio :: divide both terms by their HCF"
+     ]
+    },
+    {
+     "id": "m2-01",
+     "book": "gp2",
+     "no": 1,
+     "title": "Fractions in Disguise",
+     "topics": [
+      "Percentages",
+      "Converting fractions and percentages",
+      "Percentage increase/decrease",
+      "Profit, loss and discount",
+      "Simple interest"
+     ],
+     "summary": "Percentages as fractions with denominator 100 and their uses — increase/decrease, profit and loss, discounts and interest.",
+     "keyPoints": [
+      "Percent :: per hundred; x% = x/100",
+      "Percentage change :: (change ÷ original) × 100",
+      "Profit % :: (Profit ÷ CP) × 100",
+      "Discount :: Marked price − Selling price",
+      "Simple interest :: SI = P × R × T ÷ 100",
+      "Successive changes :: +10% then −10% gives a net 1% decrease"
+     ]
+    },
+    {
+     "id": "m2-02",
+     "book": "gp2",
+     "no": 2,
+     "title": "The Baudhayana-Pythagoras Theorem",
+     "topics": [
+      "Right triangles",
+      "Statement of the theorem",
+      "Pythagorean triples",
+      "Applications"
+     ],
+     "summary": "In a right-angled triangle, the square on the hypotenuse equals the sum of squares on the other two sides — stated by Baudhayana in the Sulba-sutras.",
+     "keyPoints": [
+      "Baudhayana–Pythagoras theorem :: hypotenuse² = base² + height²",
+      "Hypotenuse :: the side opposite the right angle; the longest side",
+      "Pythagorean triple :: three whole numbers with a² + b² = c², e.g. 3, 4, 5",
+      "Converse :: if a² + b² = c², the triangle is right-angled",
+      "Diagonal of a square of side a :: a√2",
+      "Baudhayana Sulba-sutra :: ancient Indian text (c. 800 BCE) on altar construction"
+     ]
+    },
+    {
+     "id": "m2-03",
+     "book": "gp2",
+     "no": 3,
+     "title": "Proportional Reasoning-2",
+     "topics": [
+      "Inverse proportion",
+      "Direct vs inverse",
+      "Time and work",
+      "Speed, time and distance"
+     ],
+     "summary": "Quantities that vary inversely — when one increases the other decreases so that their product is constant.",
+     "keyPoints": [
+      "Inverse proportion :: x × y stays constant",
+      "Workers and days :: more workers → fewer days (inverse)",
+      "Speed and time for fixed distance :: inverse proportion",
+      "Distance :: speed × time"
+     ]
+    },
+    {
+     "id": "m2-04",
+     "book": "gp2",
+     "no": 4,
+     "title": "Exploring Some Geometric Themes",
+     "topics": [
+      "3D shapes",
+      "Faces, edges, vertices",
+      "Euler's formula",
+      "Nets and views",
+      "Symmetry"
+     ],
+     "summary": "Solids, their nets and views from different sides, and counting faces, edges and vertices of polyhedra.",
+     "keyPoints": [
+      "Euler's formula :: F + V − E = 2 for polyhedra",
+      "Cube :: 6 faces, 12 edges, 8 vertices",
+      "Net :: a 2D pattern that folds into a 3D shape",
+      "Polyhedron :: solid with flat polygonal faces",
+      "Prism :: two identical parallel polygon bases joined by rectangles",
+      "Pyramid :: polygon base with triangular faces meeting at an apex"
+     ]
+    },
+    {
+     "id": "m2-05",
+     "book": "gp2",
+     "no": 5,
+     "title": "Tales by Dots and Lines",
+     "topics": [
+      "Reading graphs",
+      "Line graphs",
+      "Coordinates",
+      "Data handling",
+      "Mean, median, mode"
+     ],
+     "summary": "Representing and interpreting data with dot plots, line graphs and coordinates, and summarising data using averages.",
+     "keyPoints": [
+      "Mean :: sum of observations ÷ number of observations",
+      "Median :: middle value when data is arranged in order",
+      "Mode :: the most frequent value",
+      "Coordinates (x, y) :: x is horizontal distance, y is vertical distance from origin",
+      "Line graph :: shows change over time",
+      "Range :: highest value − lowest value"
+     ]
+    },
+    {
+     "id": "m2-06",
+     "book": "gp2",
+     "no": 6,
+     "title": "Algebra Play",
+     "topics": [
+      "Algebraic expressions",
+      "Linear equations",
+      "Number tricks with algebra",
+      "Factorisation"
+     ],
+     "summary": "Using algebra to explain number tricks and patterns, solving linear equations, and simple factorisation.",
+     "keyPoints": [
+      "Linear equation :: equation where the highest power of the variable is 1",
+      "Transposing :: moving a term to the other side changes its sign",
+      "Factorisation :: writing an expression as a product, e.g. 6x + 9 = 3(2x + 3)",
+      "Like terms :: terms with the same variables and powers"
+     ]
+    },
+    {
+     "id": "m2-07",
+     "book": "gp2",
+     "no": 7,
+     "title": "Area",
+     "topics": [
+      "Area of rectangle and square",
+      "Area of triangle",
+      "Area of parallelogram",
+      "Area of trapezium",
+      "Area of rhombus",
+      "Area of circle"
+     ],
+     "summary": "Finding areas of plane figures, including trapeziums, rhombuses and composite shapes.",
+     "keyPoints": [
+      "Triangle :: ½ × base × height",
+      "Parallelogram :: base × height",
+      "Trapezium :: ½ × (sum of parallel sides) × height",
+      "Rhombus :: ½ × d₁ × d₂",
+      "Circle :: πr²",
+      "Circumference :: 2πr"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science",
+   "icon": "🔬",
+   "color": "#16a37f",
+   "books": [
+    {
+     "id": "cur",
+     "title": "Curiosity"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "sci-01",
+     "book": "cur",
+     "no": 1,
+     "section": "General",
+     "title": "Exploring the Investigative World of Science",
+     "topics": [
+      "Scientific method",
+      "Observation and inference",
+      "Variables and fair tests",
+      "Recording data"
+     ],
+     "summary": "How scientists investigate: observing, asking questions, forming hypotheses, doing fair tests and drawing conclusions from evidence.",
+     "keyPoints": [
+      "Hypothesis :: a testable explanation or prediction",
+      "Observation :: information gathered with the senses or instruments",
+      "Inference :: a conclusion drawn from observations",
+      "Independent variable :: the factor you change in an experiment",
+      "Dependent variable :: the factor you measure",
+      "Controlled variables :: factors kept the same for a fair test"
+     ]
+    },
+    {
+     "id": "sci-02",
+     "book": "cur",
+     "no": 2,
+     "section": "Biology",
+     "title": "The Invisible Living World: Beyond Our Naked Eye",
+     "topics": [
+      "Cells and microscopes",
+      "Types of microorganisms",
+      "Useful microorganisms",
+      "Harmful microorganisms",
+      "Food preservation"
+     ],
+     "summary": "Microorganisms — bacteria, fungi, protozoa, algae and viruses — seen through a microscope; their uses in food, medicine and the environment, and the diseases they cause.",
+     "keyPoints": [
+      "Microorganisms :: living things too small to see with the naked eye",
+      "Fermentation :: yeast converts sugar into alcohol and carbon dioxide",
+      "Lactobacillus :: bacterium that turns milk into curd",
+      "Antibiotic :: medicine that kills or stops bacteria, e.g. penicillin (Alexander Fleming)",
+      "Virus :: reproduces only inside a host cell",
+      "Nitrogen fixation :: Rhizobium in root nodules of legumes fixes nitrogen",
+      "Decomposers :: microbes that break down dead matter into nutrients",
+      "Cell :: the basic unit of life"
+     ]
+    },
+    {
+     "id": "sci-03",
+     "book": "cur",
+     "no": 3,
+     "section": "Biology",
+     "title": "Health: The Ultimate Treasure",
+     "topics": [
+      "What is health",
+      "Communicable diseases",
+      "Non-communicable diseases",
+      "Immunity and vaccines",
+      "Healthy habits"
+     ],
+     "summary": "Health as physical, mental and social well-being; how diseases spread and how hygiene, nutrition, vaccination and lifestyle protect us.",
+     "keyPoints": [
+      "Health (WHO) :: complete physical, mental and social well-being",
+      "Communicable disease :: spreads from person to person, e.g. tuberculosis, COVID-19",
+      "Non-communicable disease :: does not spread by contact, e.g. diabetes",
+      "Vector :: an organism that carries a pathogen, e.g. female Anopheles mosquito (malaria)",
+      "Vaccine :: prepares the immune system to fight a specific pathogen",
+      "Edward Jenner :: developed the smallpox vaccine (1796)",
+      "Antibiotics :: work against bacteria, not viruses"
+     ]
+    },
+    {
+     "id": "sci-04",
+     "book": "cur",
+     "no": 4,
+     "section": "Physics",
+     "title": "Electricity: Magnetic and Heating Effects",
+     "topics": [
+      "Electric circuits",
+      "Heating effect of current",
+      "Magnetic effect of current",
+      "Electromagnets",
+      "Electrical safety"
+     ],
+     "summary": "An electric current heats a wire and produces a magnetic field; these effects are used in heaters, fuses, electromagnets and electric bells.",
+     "keyPoints": [
+      "Heating effect :: current through a wire produces heat (heater, iron, bulb)",
+      "Nichrome :: high-resistance alloy used in heating elements",
+      "Fuse :: a safety wire that melts when current is too high",
+      "MCB :: miniature circuit breaker — a switch that trips on overload",
+      "Magnetic effect :: a current-carrying wire behaves like a magnet (Oersted)",
+      "Electromagnet :: coil of wire around iron that is magnetic only when current flows",
+      "Electric bell :: works on the magnetic effect of current"
+     ]
+    },
+    {
+     "id": "sci-05",
+     "book": "cur",
+     "no": 5,
+     "section": "Physics",
+     "title": "Exploring Forces",
+     "topics": [
+      "Push and pull",
+      "Contact forces",
+      "Non-contact forces",
+      "Friction",
+      "Gravity and weight",
+      "Effects of force"
+     ],
+     "summary": "Forces as pushes or pulls that change motion or shape; contact forces like friction and muscular force, and non-contact forces like gravity, magnetic and electrostatic force.",
+     "keyPoints": [
+      "Force :: a push or pull; SI unit newton (N)",
+      "Contact forces :: muscular force, friction, normal force",
+      "Non-contact forces :: gravitational, magnetic, electrostatic",
+      "Friction :: opposes relative motion between surfaces in contact",
+      "Weight :: force of gravity on a body = mass × g",
+      "Mass vs weight :: mass is constant; weight changes with gravity (Moon ≈ 1/6 of Earth)",
+      "Spring balance :: instrument to measure force"
+     ]
+    },
+    {
+     "id": "sci-06",
+     "book": "cur",
+     "no": 6,
+     "section": "Physics",
+     "title": "Pressure, Winds, Storms, and Cyclones",
+     "topics": [
+      "Pressure",
+      "Pressure in liquids",
+      "Atmospheric pressure",
+      "Wind",
+      "Thunderstorms and cyclones",
+      "Safety measures"
+     ],
+     "summary": "Pressure is force per unit area; air pressure differences cause winds, and warm moist air rising over seas can build thunderstorms and cyclones.",
+     "keyPoints": [
+      "Pressure :: force ÷ area; SI unit pascal (Pa) = N/m²",
+      "Liquid pressure :: increases with depth",
+      "Atmospheric pressure :: pressure due to the weight of air above us",
+      "Wind :: air moves from high pressure to low pressure",
+      "Cyclone :: a large low-pressure storm system with strong spiralling winds",
+      "Eye of a cyclone :: calm, low-pressure centre",
+      "IMD :: India Meteorological Department issues cyclone warnings"
+     ]
+    },
+    {
+     "id": "sci-07",
+     "book": "cur",
+     "no": 7,
+     "section": "Chemistry",
+     "title": "Particulate Nature of Matter",
+     "topics": [
+      "Matter is made of particles",
+      "Spaces between particles",
+      "States of matter",
+      "Diffusion",
+      "Change of state"
+     ],
+     "summary": "All matter is made of tiny particles with spaces between them, held by attractive forces; their arrangement and motion explain solids, liquids and gases.",
+     "keyPoints": [
+      "Matter :: anything that has mass and occupies space",
+      "Solid :: particles closely packed, fixed shape and volume",
+      "Liquid :: fixed volume but takes shape of container",
+      "Gas :: no fixed shape or volume; particles far apart",
+      "Diffusion :: particles spreading from higher to lower concentration",
+      "Melting point :: temperature at which a solid becomes liquid",
+      "Sublimation :: solid changes directly into gas, e.g. camphor"
+     ]
+    },
+    {
+     "id": "sci-08",
+     "book": "cur",
+     "no": 8,
+     "section": "Chemistry",
+     "title": "Nature of Matter: Elements, Compounds, and Mixtures",
+     "topics": [
+      "Pure substances",
+      "Elements",
+      "Compounds",
+      "Mixtures",
+      "Metals and non-metals",
+      "Separation of mixtures"
+     ],
+     "summary": "Classifying matter into elements, compounds and mixtures, and properties of metals and non-metals.",
+     "keyPoints": [
+      "Element :: made of only one kind of atom, e.g. oxygen, iron",
+      "Compound :: two or more elements chemically combined in a fixed ratio, e.g. water (H₂O)",
+      "Mixture :: substances mixed physically in any ratio, e.g. air",
+      "Homogeneous mixture :: uniform composition, e.g. salt solution",
+      "Heterogeneous mixture :: non-uniform, e.g. sand in water",
+      "Metals :: lustrous, malleable, ductile, good conductors",
+      "Non-metals :: usually dull, brittle, poor conductors (graphite is an exception)"
+     ]
+    },
+    {
+     "id": "sci-09",
+     "book": "cur",
+     "no": 9,
+     "section": "Chemistry",
+     "title": "The Amazing World of Solutes, Solvents, and Solutions",
+     "topics": [
+      "Solute, solvent, solution",
+      "Solubility",
+      "Saturated solutions",
+      "Concentration",
+      "Density"
+     ],
+     "summary": "Solutions form when a solute dissolves in a solvent; solubility depends on temperature, and concentration tells how much solute is present.",
+     "keyPoints": [
+      "Solute :: the substance that dissolves",
+      "Solvent :: the substance in which solute dissolves",
+      "Water :: often called the universal solvent",
+      "Saturated solution :: no more solute can dissolve at that temperature",
+      "Solubility :: maximum solute that dissolves in a given amount of solvent at a temperature",
+      "Concentration :: amount of solute in a given amount of solution",
+      "Density :: mass ÷ volume"
+     ]
+    },
+    {
+     "id": "sci-10",
+     "book": "cur",
+     "no": 10,
+     "section": "Physics",
+     "title": "Light: Mirrors and Lenses",
+     "topics": [
+      "Reflection",
+      "Plane mirror",
+      "Spherical mirrors",
+      "Lenses",
+      "Images formed",
+      "Uses of mirrors and lenses"
+     ],
+     "summary": "Reflection of light by plane and spherical (concave, convex) mirrors and refraction through convex and concave lenses, with their everyday uses.",
+     "keyPoints": [
+      "Laws of reflection :: angle of incidence = angle of reflection; all lie in one plane",
+      "Plane mirror image :: virtual, erect, same size, laterally inverted",
+      "Concave mirror :: converging; used in torches, shaving mirrors, dentists' mirrors",
+      "Convex mirror :: diverging; wider view, used as rear-view mirrors",
+      "Convex lens :: thicker in middle, converges light; used in magnifying glasses",
+      "Concave lens :: thinner in middle, diverges light",
+      "Real image :: can be obtained on a screen"
+     ]
+    },
+    {
+     "id": "sci-11",
+     "book": "cur",
+     "no": 11,
+     "section": "Physics",
+     "title": "Keeping Time with the Skies",
+     "topics": [
+      "Day and night",
+      "Phases of the Moon",
+      "Lunar and solar calendars",
+      "Seasons",
+      "Time-keeping"
+     ],
+     "summary": "How the motions of the Earth and Moon give us days, months and years, and how calendars and time-keeping are based on the sky.",
+     "keyPoints": [
+      "Day :: one rotation of Earth on its axis (about 24 h)",
+      "Year :: one revolution of Earth around the Sun (about 365¼ days)",
+      "Lunar month :: about 29.5 days from one new moon to the next",
+      "Phases of the Moon :: changing shapes of the lit part of the Moon we see",
+      "Leap year :: adds a day every 4 years to keep calendar in step",
+      "Seasons :: caused by the tilt of Earth's axis",
+      "Indian national calendar :: Saka calendar"
+     ]
+    },
+    {
+     "id": "sci-12",
+     "book": "cur",
+     "no": 12,
+     "section": "Biology",
+     "title": "How Nature Works in Harmony",
+     "topics": [
+      "Ecosystems",
+      "Food chains and webs",
+      "Producers, consumers, decomposers",
+      "Interdependence",
+      "Conservation"
+     ],
+     "summary": "Living and non-living components interact in ecosystems; energy flows through food chains and nutrients recycle through decomposers.",
+     "keyPoints": [
+      "Ecosystem :: living organisms interacting with each other and their non-living surroundings",
+      "Producers :: green plants that make food by photosynthesis",
+      "Consumers :: herbivores, carnivores, omnivores",
+      "Decomposers :: bacteria and fungi that break down dead matter",
+      "Food web :: interconnected food chains",
+      "Biodiversity :: variety of life in an area"
+     ]
+    },
+    {
+     "id": "sci-13",
+     "book": "cur",
+     "no": 13,
+     "section": "General",
+     "title": "Our Home: Earth, a Unique Life Sustaining Planet",
+     "topics": [
+      "Conditions for life",
+      "Atmosphere",
+      "Water on Earth",
+      "Earth in the solar system",
+      "Protecting the Earth"
+     ],
+     "summary": "What makes Earth special — right distance from the Sun, liquid water, a protective atmosphere and magnetic field — and why we must protect it.",
+     "keyPoints": [
+      "Goldilocks zone :: distance from a star where liquid water can exist",
+      "Ozone layer :: absorbs harmful ultraviolet rays",
+      "Greenhouse effect :: gases trap heat keeping Earth warm",
+      "Air composition :: about 78% nitrogen, 21% oxygen",
+      "Water on Earth :: about 71% of surface; most is salty ocean water",
+      "Magnetic field :: shields Earth from charged particles of solar wind"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sst",
+   "name": "Social Science",
+   "icon": "🌏",
+   "color": "#e8833a",
+   "books": [
+    {
+     "id": "es1",
+     "title": "Exploring Society: India and Beyond — Part 1"
+    },
+    {
+     "id": "es2",
+     "title": "Exploring Society: India and Beyond — Part 2"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "sst1-01",
+     "book": "es1",
+     "no": 1,
+     "section": "Geography",
+     "title": "Natural Resources and Their Use",
+     "topics": [
+      "Types of resources",
+      "Renewable and non-renewable",
+      "Distribution of resources",
+      "Conservation",
+      "Sustainable development"
+     ],
+     "summary": "Natural resources — land, water, soil, forests, minerals and energy — their classification, uneven distribution, and the need for sustainable use.",
+     "keyPoints": [
+      "Natural resource :: anything from nature useful to humans",
+      "Renewable resource :: replenished naturally, e.g. solar energy, forests",
+      "Non-renewable resource :: limited stock, e.g. coal, petroleum",
+      "Sustainable development :: meeting present needs without harming future generations",
+      "Conservation :: careful use and protection of resources",
+      "Reduce, Reuse, Recycle :: three Rs of conservation"
+     ]
+    },
+    {
+     "id": "sst1-02",
+     "book": "es1",
+     "no": 2,
+     "section": "History",
+     "title": "Reshaping India's Political Map",
+     "topics": [
+      "Delhi Sultanate",
+      "Vijayanagara and regional kingdoms",
+      "Mughal Empire",
+      "Resistance and administration"
+     ],
+     "summary": "How India's political map changed between the 12th and 17th centuries with the Delhi Sultanate, regional kingdoms like Vijayanagara, and the Mughal Empire.",
+     "keyPoints": [
+      "Delhi Sultanate :: five dynasties ruled from Delhi (1206–1526)",
+      "First Battle of Panipat (1526) :: Babur defeated Ibrahim Lodi, founding Mughal rule",
+      "Vijayanagara Empire :: founded 1336 by Harihara and Bukka; capital Hampi",
+      "Krishnadevaraya :: greatest ruler of Vijayanagara",
+      "Akbar :: Mughal emperor; introduced mansabdari system",
+      "Rana Pratap :: Mewar ruler who fought Akbar at Haldighati (1576)"
+     ]
+    },
+    {
+     "id": "sst1-03",
+     "book": "es1",
+     "no": 3,
+     "section": "History",
+     "title": "The Rise of the Marathas",
+     "topics": [
+      "Shivaji Maharaj",
+      "Maratha administration",
+      "Peshwas",
+      "Expansion of Maratha power",
+      "Maratha navy"
+     ],
+     "summary": "The rise of Maratha power under Chhatrapati Shivaji, its administration and forts, and expansion under the Peshwas across much of India in the 18th century.",
+     "keyPoints": [
+      "Shivaji :: crowned Chhatrapati at Raigad in 1674",
+      "Ashtapradhan :: Shivaji's council of eight ministers",
+      "Chauth :: one-fourth of land revenue collected by the Marathas",
+      "Sardeshmukhi :: an additional 10% levy",
+      "Peshwa :: chief minister; Baji Rao I expanded Maratha power",
+      "Third Battle of Panipat (1761) :: Marathas vs Ahmad Shah Abdali",
+      "Kanhoji Angre :: famous Maratha naval commander"
+     ]
+    },
+    {
+     "id": "sst1-04",
+     "book": "es1",
+     "no": 4,
+     "section": "History",
+     "title": "The Colonial Era in India",
+     "topics": [
+      "Arrival of Europeans",
+      "East India Company",
+      "Battles of Plassey and Buxar",
+      "Colonial economy",
+      "Revolt of 1857",
+      "Impact of colonial rule"
+     ],
+     "summary": "How the British East India Company turned from traders into rulers, the economic exploitation of India, and resistance including the Revolt of 1857.",
+     "keyPoints": [
+      "Battle of Plassey (1757) :: Robert Clive defeated Siraj-ud-Daulah",
+      "Battle of Buxar (1764) :: gave the Company Diwani rights of Bengal",
+      "Drain of wealth :: Dadabhai Naoroji's idea of India's wealth flowing to Britain",
+      "Doctrine of Lapse :: Dalhousie's policy of annexing states without a natural heir",
+      "Revolt of 1857 :: began at Meerut; after it, rule passed to the British Crown (1858)",
+      "Deindustrialisation :: decline of Indian handicrafts under colonial rule"
+     ]
+    },
+    {
+     "id": "sst1-05",
+     "book": "es1",
+     "no": 5,
+     "section": "Civics",
+     "title": "Universal Franchise and India's Electoral System",
+     "topics": [
+      "Universal adult franchise",
+      "Election Commission",
+      "Electoral process",
+      "EVMs and VVPAT",
+      "Political parties"
+     ],
+     "summary": "Every adult citizen of India has the right to vote; the independent Election Commission conducts free and fair elections.",
+     "keyPoints": [
+      "Universal adult franchise :: every citizen 18 years or older can vote",
+      "Election Commission of India :: constitutional body (Article 324) that conducts elections",
+      "First general election :: 1951–52",
+      "EVM :: electronic voting machine",
+      "VVPAT :: paper slip that lets voters verify their vote",
+      "NOTA :: 'None of the Above' option",
+      "Model Code of Conduct :: rules for parties and candidates during elections"
+     ]
+    },
+    {
+     "id": "sst1-06",
+     "book": "es1",
+     "no": 6,
+     "section": "Civics",
+     "title": "The Parliamentary System: Legislature and Executive",
+     "topics": [
+      "Parliament",
+      "Lok Sabha and Rajya Sabha",
+      "Making of laws",
+      "President, Prime Minister and Council of Ministers",
+      "Accountability"
+     ],
+     "summary": "India's Parliament — the President, Lok Sabha and Rajya Sabha — makes laws, and the executive led by the Prime Minister is responsible to the Lok Sabha.",
+     "keyPoints": [
+      "Parliament :: President + Lok Sabha + Rajya Sabha",
+      "Lok Sabha :: House of the People; members directly elected; maximum 550 (543 elected at present)",
+      "Rajya Sabha :: Council of States; maximum 250 members; a permanent house",
+      "Prime Minister :: head of the government; leader of the majority in Lok Sabha",
+      "President :: constitutional head of the state",
+      "Bill :: a proposed law; becomes an Act after both houses pass and the President assents",
+      "Question Hour :: when MPs question ministers"
+     ]
+    },
+    {
+     "id": "sst1-07",
+     "book": "es1",
+     "no": 7,
+     "section": "Economics",
+     "title": "Factors of Production",
+     "topics": [
+      "Land",
+      "Labour",
+      "Capital",
+      "Entrepreneurship",
+      "Human capital"
+     ],
+     "summary": "Production needs land, labour, capital and entrepreneurship; human capital (skills, health, education) makes these more productive.",
+     "keyPoints": [
+      "Factors of production :: land, labour, capital, entrepreneurship",
+      "Land :: all natural resources used in production",
+      "Labour :: human effort, physical or mental",
+      "Physical capital :: tools, machines, buildings",
+      "Working capital :: raw materials and money in hand",
+      "Entrepreneur :: person who organises other factors and takes risks",
+      "Human capital :: skills and knowledge of people"
+     ]
+    },
+    {
+     "id": "sst2-01",
+     "book": "es2",
+     "no": 1,
+     "section": "Geography",
+     "title": "World Geography: Some Glimpses",
+     "topics": [
+      "Continents and oceans",
+      "Latitudes and longitudes",
+      "Major landforms",
+      "Climate zones"
+     ],
+     "summary": "A tour of the world's continents, oceans, landforms and climate zones, and how latitude and longitude locate places.",
+     "keyPoints": [
+      "Continents :: Asia, Africa, North America, South America, Antarctica, Europe, Australia",
+      "Largest ocean :: Pacific Ocean",
+      "Equator :: 0° latitude, divides Earth into hemispheres",
+      "Prime Meridian :: 0° longitude through Greenwich",
+      "Tropic of Cancer :: 23½° N — passes through India",
+      "Highest peak :: Mount Everest (8,849 m)"
+     ]
+    },
+    {
+     "id": "sst2-06",
+     "book": "es2",
+     "no": 6,
+     "section": "Geography",
+     "title": "Dynamics of Population",
+     "topics": [
+      "Population distribution",
+      "Population density",
+      "Census",
+      "Sex ratio and literacy",
+      "Population as a resource"
+     ],
+     "summary": "How population is distributed and changes over time, key measures like density, sex ratio and literacy, and people as a resource.",
+     "keyPoints": [
+      "Population density :: number of people per square kilometre",
+      "Census :: official population count, held every 10 years in India",
+      "Sex ratio :: number of females per 1000 males",
+      "Birth rate :: live births per 1000 people per year",
+      "Migration :: movement of people from one place to another",
+      "Demographic dividend :: benefit from a large working-age population"
+     ]
+    },
+    {
+     "id": "sst2-07",
+     "book": "es2",
+     "no": 7,
+     "section": "Geography",
+     "title": "India's Urban Landscape",
+     "topics": [
+      "Urbanisation",
+      "Types of settlements",
+      "Urban problems",
+      "Urban planning",
+      "Urban local bodies"
+     ],
+     "summary": "Growth of towns and cities in India, their problems like housing, traffic and waste, and how planning and local bodies manage them.",
+     "keyPoints": [
+      "Urbanisation :: increase in the share of people living in towns and cities",
+      "Megacity :: city with more than 10 million people",
+      "Rural–urban migration :: movement from villages to cities for jobs",
+      "Municipal corporation :: local body governing a large city",
+      "Smart Cities Mission :: government scheme for planned urban development",
+      "Slums :: crowded areas lacking basic services"
+     ]
+    },
+    {
+     "id": "sst2-08",
+     "book": "es2",
+     "no": 8,
+     "section": "History",
+     "title": "Cultural Currents: 13th to 17th Centuries",
+     "topics": [
+      "Bhakti movement",
+      "Sufi tradition",
+      "Sikhism",
+      "Literature and languages",
+      "Art and architecture"
+     ],
+     "summary": "Bhakti and Sufi movements, the teachings of Guru Nanak, and the growth of regional literature, music and architecture in medieval India.",
+     "keyPoints": [
+      "Bhakti :: personal devotion to God, rejecting rigid rituals and caste",
+      "Kabir :: weaver-poet who criticised ritualism; his dohas are famous",
+      "Mirabai :: Rajput princess devoted to Krishna",
+      "Guru Nanak :: founder of Sikhism; taught one God and equality",
+      "Sufism :: mystical Islam; khanqahs; Nizamuddin Auliya, Moinuddin Chishti",
+      "Tulsidas :: wrote Ramcharitmanas in Awadhi",
+      "Sant Tukaram, Namdev :: Bhakti saints of Maharashtra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "icon": "📖",
+   "color": "#9b59d0",
+   "books": [
+    {
+     "id": "poorvi",
+     "title": "Poorvi (Reader)"
+    },
+    {
+     "id": "grammar",
+     "title": "Grammar"
+    },
+    {
+     "id": "writing",
+     "title": "Writing Skills"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "eng-r01",
+     "book": "poorvi",
+     "no": 1,
+     "section": "Unit 1: Wit and Wisdom",
+     "title": "The Wit that Won Hearts",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Prose — Unit 1.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r02",
+     "book": "poorvi",
+     "no": 2,
+     "section": "Unit 1: Wit and Wisdom",
+     "title": "A Concrete Example (poem)",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Poem — Unit 1.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r03",
+     "book": "poorvi",
+     "no": 3,
+     "section": "Unit 1: Wit and Wisdom",
+     "title": "Wisdom Paves the Way (play)",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Play — Unit 1.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r04",
+     "book": "poorvi",
+     "no": 4,
+     "section": "Unit 2: Values and Dispositions",
+     "verify": true,
+     "title": "A Tale of Valour: Major Somnath Sharma and the Battle of Badgam",
+     "topics": [
+      "Comprehension",
+      "Background",
+      "Vocabulary"
+     ],
+     "summary": "The story of Major Somnath Sharma, who led his company at Badgam near Srinagar in November 1947 against raiders and became the first recipient of the Param Vir Chakra.",
+     "keyPoints": [
+      "Major Somnath Sharma :: 4th Battalion, Kumaon Regiment; died defending Badgam on 3 November 1947",
+      "Param Vir Chakra :: India's highest wartime gallantry award; Somnath Sharma was its first recipient",
+      "Badgam :: village near Srinagar airfield",
+      "Valour :: great courage in the face of danger"
+     ]
+    },
+    {
+     "id": "eng-r05",
+     "book": "poorvi",
+     "no": 5,
+     "section": "Unit 2: Values and Dispositions",
+     "title": "Somebody's Mother (poem)",
+     "topics": [
+      "Comprehension",
+      "Poetic devices",
+      "Theme"
+     ],
+     "summary": "Mary Dow Brine's poem about an old woman waiting to cross a busy, snowy street, ignored by schoolboys until one kind boy helps her — because she is 'somebody's mother'.",
+     "keyPoints": [
+      "Poet :: Mary Dow Brine",
+      "Theme :: kindness and respect for the elderly",
+      "The kind boy's reason :: she is somebody's mother, and someone may help his own mother one day",
+      "Setting :: a crowded street on a cold winter day"
+     ]
+    },
+    {
+     "id": "eng-r06",
+     "book": "poorvi",
+     "no": 6,
+     "section": "Unit 2: Values and Dispositions",
+     "title": "Verghese Kurien — I Too Had a Dream",
+     "topics": [
+      "Comprehension",
+      "Background",
+      "Vocabulary"
+     ],
+     "summary": "Dr Verghese Kurien's journey at Anand, Gujarat, building the farmer-owned dairy cooperative (Amul) that led to India's White Revolution.",
+     "keyPoints": [
+      "Verghese Kurien :: 'Father of the White Revolution' in India",
+      "Amul :: dairy cooperative brand from Anand, Gujarat",
+      "Operation Flood :: programme that made India the world's largest milk producer",
+      "Cooperative :: organisation owned and run by its members",
+      "Tribhuvandas Patel :: farmer leader of the Kaira cooperative who worked with Kurien",
+      "National Milk Day :: 26 November, Kurien's birthday"
+     ]
+    },
+    {
+     "id": "eng-r07",
+     "book": "poorvi",
+     "no": 7,
+     "section": "Unit 3: Mystery and Magic",
+     "verify": true,
+     "title": "The Case of the Fifth Word",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Story — Unit 3.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r08",
+     "book": "poorvi",
+     "no": 8,
+     "section": "Unit 3: Mystery and Magic",
+     "verify": true,
+     "title": "The Magic Brush of Dreams (poem)",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Poem — Unit 3.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r09",
+     "book": "poorvi",
+     "no": 9,
+     "section": "Unit 3",
+     "verify": true,
+     "title": "Spectacular Wonders",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Non-fiction.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r10",
+     "book": "poorvi",
+     "no": 10,
+     "section": "Unit 4",
+     "verify": true,
+     "title": "Harvest Hymn (poem)",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Poem.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r11",
+     "book": "poorvi",
+     "no": 11,
+     "section": "Unit 4",
+     "verify": true,
+     "title": "Waiting for the Rain",
+     "topics": [
+      "Comprehension"
+     ],
+     "summary": "Story.",
+     "keyPoints": [],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r13",
+     "book": "poorvi",
+     "no": 13,
+     "section": "Unit 5: Science and Curiosity",
+     "title": "Feathered Friend",
+     "topics": [
+      "Comprehension",
+      "Character",
+      "Theme"
+     ],
+     "summary": "Arthur C. Clarke's story of Claribel, a canary smuggled onto a space station, whose fainting warns the crew that the air-purifier has failed and oxygen is running low.",
+     "keyPoints": [
+      "Author :: Arthur C. Clarke",
+      "Claribel :: canary secretly brought aboard by Sven Olsen",
+      "Warning :: Claribel fainted because carbon dioxide had built up when the air purifier failed",
+      "Lesson :: canaries were once used in coal mines to detect bad air",
+      "Weightlessness :: Claribel learned to fly in zero gravity"
+     ]
+    },
+    {
+     "id": "eng-r14",
+     "book": "poorvi",
+     "no": 14,
+     "section": "Unit 5: Science and Curiosity",
+     "title": "Magnifying Glass (poem)",
+     "topics": [
+      "Comprehension",
+      "Theme"
+     ],
+     "summary": "A poem about how a simple magnifying glass reveals the wonders of tiny, everyday things that we normally miss.",
+     "keyPoints": [
+      "Theme :: curiosity reveals wonder in small things",
+      "Magnifying glass :: a convex lens that makes things look bigger"
+     ],
+     "questionsPending": true
+    },
+    {
+     "id": "eng-r15",
+     "book": "poorvi",
+     "no": 15,
+     "section": "Unit 5: Science and Curiosity",
+     "title": "Bibha Chowdhuri — The Beam of Light",
+     "topics": [
+      "Comprehension",
+      "Background"
+     ],
+     "summary": "The life of Bibha Chowdhuri, a pioneering Indian woman physicist who studied cosmic rays and particles, worked with D.M. Bose and later at Manchester, and after whom a star was named.",
+     "keyPoints": [
+      "Bibha Chowdhuri :: Indian particle physicist (1913–1991)",
+      "Research :: cosmic rays and mesons using photographic plates",
+      "Mentor :: D.M. Bose at Bose Institute, Kolkata",
+      "PhD :: University of Manchester under Patrick Blackett",
+      "Star 'Bibha' :: HD 86081 was named after her in 2019"
+     ]
+    },
+    {
+     "id": "eng-g01",
+     "book": "grammar",
+     "no": 1,
+     "section": "Grammar",
+     "title": "Tenses",
+     "topics": [
+      "Present tense",
+      "Past tense",
+      "Future tense",
+      "Perfect and continuous forms"
+     ],
+     "summary": "Using the twelve tense forms correctly to show time and aspect of actions.",
+     "keyPoints": [
+      "Simple present :: habits and universal truths — 'The sun rises in the east.'",
+      "Present perfect :: has/have + V3 — 'She has finished.'",
+      "Past continuous :: was/were + V-ing",
+      "Past perfect :: had + V3 — earlier of two past actions",
+      "Future :: will/shall + V1",
+      "Present perfect continuous :: has/have been + V-ing + since/for"
+     ]
+    },
+    {
+     "id": "eng-g02",
+     "book": "grammar",
+     "no": 2,
+     "section": "Grammar",
+     "title": "Active and Passive Voice",
+     "topics": [
+      "Changing voice",
+      "Passive in different tenses",
+      "When to use passive"
+     ],
+     "summary": "Changing sentences between active and passive voice, keeping the tense the same.",
+     "keyPoints": [
+      "Passive structure :: object + form of 'be' + V3 + by + agent",
+      "Simple present passive :: is/am/are + V3",
+      "Present continuous passive :: is/am/are being + V3",
+      "Perfect passive :: has/have/had been + V3",
+      "Modal passive :: modal + be + V3",
+      "Use passive :: when the doer is unknown or unimportant"
+     ]
+    },
+    {
+     "id": "eng-g03",
+     "book": "grammar",
+     "no": 3,
+     "section": "Grammar",
+     "title": "Reported Speech",
+     "topics": [
+      "Statements",
+      "Questions",
+      "Commands and requests",
+      "Change of tense and pronouns"
+     ],
+     "summary": "Reporting what someone said, with the right reporting verb and changes in tense, pronouns and time words.",
+     "keyPoints": [
+      "Backshift :: present → past, past → past perfect (when reporting verb is past)",
+      "Yes/no questions :: use if/whether",
+      "Wh-questions :: keep the wh-word; use statement word order",
+      "Commands :: told/ordered + to + verb",
+      "Requests :: requested + to + verb",
+      "Time words :: now → then, today → that day, tomorrow → the next day"
+     ]
+    },
+    {
+     "id": "eng-g04",
+     "book": "grammar",
+     "no": 4,
+     "section": "Grammar",
+     "title": "Modals",
+     "topics": [
+      "Ability",
+      "Permission",
+      "Obligation",
+      "Possibility",
+      "Advice"
+     ],
+     "summary": "Using can, could, may, might, must, should, ought to, will, would to express ability, permission, duty, possibility and advice.",
+     "keyPoints": [
+      "can :: ability or informal permission",
+      "may :: formal permission or possibility",
+      "must :: strong obligation or certainty",
+      "should / ought to :: advice or moral duty",
+      "might :: weak possibility",
+      "need not :: absence of necessity"
+     ]
+    },
+    {
+     "id": "eng-g05",
+     "book": "grammar",
+     "no": 5,
+     "section": "Grammar",
+     "title": "Determiners, Prepositions and Conjunctions",
+     "topics": [
+      "Articles",
+      "Determiners",
+      "Prepositions",
+      "Conjunctions"
+     ],
+     "summary": "Choosing correct articles, determiners (some, any, few, little), prepositions of time/place and linking words.",
+     "keyPoints": [
+      "a / an :: 'an' before a vowel sound — an hour, a university",
+      "the :: for specific or unique things",
+      "few / a few :: countable; 'few' = hardly any",
+      "little / a little :: uncountable",
+      "since / for :: since + point of time; for + period of time",
+      "although / despite :: although + clause; despite + noun"
+     ]
+    },
+    {
+     "id": "eng-g06",
+     "book": "grammar",
+     "no": 6,
+     "section": "Grammar",
+     "title": "Subject–Verb Agreement and Error Correction",
+     "topics": [
+      "Subject–verb agreement",
+      "Error spotting",
+      "Editing and omission"
+     ],
+     "summary": "Making verbs agree with their subjects and spotting common errors in sentences.",
+     "keyPoints": [
+      "Singular subject :: takes singular verb — 'He plays.'",
+      "Each / every / either / neither :: take singular verbs",
+      "Neither…nor / either…or :: verb agrees with the nearer subject",
+      "Collective nouns :: usually singular — 'The team is ready.'",
+      "The number of :: singular; a number of :: plural"
+     ]
+    },
+    {
+     "id": "eng-w01",
+     "book": "writing",
+     "no": 1,
+     "section": "Writing",
+     "title": "Letter Writing",
+     "topics": [
+      "Formal letter",
+      "Informal letter",
+      "Format"
+     ],
+     "summary": "Formats and conventions for formal letters (to principal, editor, officials) and informal letters (to friends and family).",
+     "keyPoints": [
+      "Formal letter parts :: sender's address, date, receiver's address, subject, salutation, body, complimentary close, name",
+      "Formal salutation :: Sir/Madam",
+      "Formal close :: Yours faithfully / Yours sincerely",
+      "Informal close :: Yours lovingly / Your loving friend",
+      "Subject line :: only in formal letters"
+     ]
+    },
+    {
+     "id": "eng-w02",
+     "book": "writing",
+     "no": 2,
+     "section": "Writing",
+     "title": "Notice, Message and Diary Entry",
+     "topics": [
+      "Notice",
+      "Message",
+      "Diary entry"
+     ],
+     "summary": "Short writing forms: notices (with name of institution, NOTICE, date, heading), messages and diary entries.",
+     "keyPoints": [
+      "Notice format :: institution name, NOTICE, date, heading, body (what, when, where, who), name and designation",
+      "Notice word limit :: about 50 words, boxed",
+      "Message :: MESSAGE, date, time, salutation, body, sender's name",
+      "Diary entry :: day, date, time, salutation 'Dear Diary', personal reflection, signature"
+     ]
+    },
+    {
+     "id": "eng-w03",
+     "book": "writing",
+     "no": 3,
+     "section": "Writing",
+     "title": "Paragraph, Story and Article Writing",
+     "topics": [
+      "Paragraph",
+      "Story",
+      "Article"
+     ],
+     "summary": "Writing organised paragraphs, stories with a beginning, middle and end, and articles with a title and byline.",
+     "keyPoints": [
+      "Paragraph :: topic sentence, supporting sentences, concluding sentence",
+      "Story :: setting, characters, conflict, climax, resolution",
+      "Article :: title, byline (By …), introduction, body, conclusion",
+      "Coherence :: use linking words like however, moreover, finally"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindi",
+   "name": "Hindi",
+   "nameLocal": "हिंदी",
+   "icon": "अ",
+   "color": "#d94f70",
+   "language": true,
+   "books": [
+    {
+     "id": "malhar",
+     "title": "मल्हार (पाठ्यपुस्तक)"
+    },
+    {
+     "id": "vyakaran",
+     "title": "व्याकरण"
+    },
+    {
+     "id": "lekhan",
+     "title": "लेखन"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "hin-01",
+     "book": "malhar",
+     "no": 1,
+     "title": "स्वदेश",
+     "section": "कविता",
+     "topics": [
+      "भावार्थ",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "देशप्रेम की कविता — जिस हृदय में स्वदेश का प्यार नहीं, वह पत्थर के समान है।",
+     "keyPoints": [
+      "कवि :: गयाप्रसाद शुक्ल 'सनेही'",
+      "मूल भाव :: देशप्रेम और देश के प्रति कर्तव्य",
+      "प्रसिद्ध पंक्ति :: वह हृदय नहीं है पत्थर है, जिसमें स्वदेश का प्यार नहीं"
+     ]
+    },
+    {
+     "id": "hin-02",
+     "book": "malhar",
+     "no": 2,
+     "title": "दो गौरैया",
+     "section": "कहानी",
+     "topics": [
+      "कथावस्तु",
+      "पात्र",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "भीष्म साहनी की कहानी — घर में घोंसला बनाने वाली गौरैयों को पिताजी भगाना चाहते हैं, पर अंत में उनके बच्चों को देखकर उनका मन बदल जाता है।",
+     "keyPoints": [
+      "लेखक :: भीष्म साहनी",
+      "मुख्य भाव :: सभी प्राणियों के प्रति करुणा और सह-अस्तित्व",
+      "पिताजी :: पहले गौरैयों को भगाने की कोशिश करते हैं, बाद में बच्चों की चीं-चीं सुनकर मुस्कराने लगते हैं",
+      "घर की तुलना :: लेखक ने घर को सराय कहा है जहाँ अनेक जीव रहते हैं"
+     ]
+    },
+    {
+     "id": "hin-03",
+     "book": "malhar",
+     "no": 3,
+     "title": "एक आशीर्वाद",
+     "section": "कविता",
+     "topics": [
+      "भावार्थ",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "दुष्यंत कुमार की कविता — बच्चे को बड़े सपने देखने, आगे बढ़ने और संवेदनशील बनने का आशीर्वाद।",
+     "keyPoints": [
+      "कवि :: दुष्यंत कुमार",
+      "मूल भाव :: बड़े सपने, साहस, संघर्ष और संवेदनशीलता का आशीर्वाद",
+      "पंक्ति :: जा तेरे स्वप्न बड़े हों"
+     ]
+    },
+    {
+     "id": "hin-04",
+     "book": "malhar",
+     "no": 4,
+     "title": "हरिद्वार",
+     "section": "पत्र / यात्रा-वृत्तांत",
+     "topics": [
+      "विषयवस्तु",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "भारतेंदु हरिश्चंद्र द्वारा पत्र के रूप में लिखा गया हरिद्वार का वर्णन — गंगा, पर्वत, वनस्पति और वहाँ के शांत, पवित्र वातावरण का चित्रण।",
+     "keyPoints": [
+      "लेखक :: भारतेंदु हरिश्चंद्र",
+      "विधा :: पत्र शैली में यात्रा-वर्णन",
+      "विषय :: हरिद्वार की प्राकृतिक सुंदरता और गंगा का वर्णन",
+      "भारतेंदु :: आधुनिक हिंदी गद्य के जनक माने जाते हैं"
+     ]
+    },
+    {
+     "id": "hin-05",
+     "book": "malhar",
+     "no": 5,
+     "title": "कबीर के दोहे",
+     "section": "कविता",
+     "topics": [
+      "दोहों का अर्थ",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "संत कबीर के दोहे — गुरु की महिमा, मधुर वाणी, अहंकार-त्याग, समय का महत्त्व और सच्ची भक्ति।",
+     "keyPoints": [
+      "कबीर :: 15वीं शताब्दी के निर्गुण भक्ति कवि",
+      "दोहा :: दो पंक्तियों का छंद",
+      "ऐसी बानी बोलिए :: मन का आपा खोय — मधुर वाणी का महत्त्व",
+      "काल करै सो आज कर :: समय का सदुपयोग",
+      "बड़ा हुआ तो क्या हुआ :: जैसे पेड़ खजूर — दूसरों के काम न आने वाला बड़प्पन व्यर्थ"
+     ]
+    },
+    {
+     "id": "hin-06",
+     "book": "malhar",
+     "no": 6,
+     "title": "एक टोकरी भर मिट्टी",
+     "section": "कहानी",
+     "topics": [
+      "कथावस्तु",
+      "पात्र",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "माधवराव सप्रे की कहानी — ज़मींदार एक गरीब विधवा की झोंपड़ी हड़प लेता है; वह एक टोकरी मिट्टी माँगती है जिसे ज़मींदार उठा नहीं पाता और उसे अपनी गलती का अहसास होता है।",
+     "keyPoints": [
+      "लेखक :: माधवराव सप्रे",
+      "मुख्य पात्र :: अनाथ विधवा, उसकी पोती, ज़मींदार",
+      "विधवा की माँग :: झोंपड़ी से एक टोकरी मिट्टी, ताकि पोती के लिए चूल्हा बना सके",
+      "संदेश :: अन्याय का बोझ उठाना कठिन है; हृदय-परिवर्तन"
+     ]
+    },
+    {
+     "id": "hin-07",
+     "book": "malhar",
+     "no": 7,
+     "title": "मत बाँधो",
+     "section": "कविता",
+     "verify": true,
+     "topics": [
+      "भावार्थ"
+     ],
+     "summary": "कविता — स्वतंत्रता और खुलेपन का भाव।",
+     "keyPoints": [
+      "मूल भाव :: बंधनों से मुक्ति और स्वतंत्र विकास"
+     ],
+     "questionsPending": true
+    },
+    {
+     "id": "hin-08",
+     "book": "malhar",
+     "no": 8,
+     "title": "नए मेहमान",
+     "section": "एकांकी",
+     "topics": [
+      "कथावस्तु",
+      "पात्र",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "उदयशंकर भट्ट की एकांकी — गर्मी की रात, छोटे से मकान में रहने वाले परिवार के यहाँ अनजान मेहमान आ जाते हैं; बाद में पता चलता है कि वे किसी और के मेहमान हैं।",
+     "keyPoints": [
+      "लेखक :: उदयशंकर भट्ट",
+      "विधा :: एकांकी",
+      "समस्या :: शहरों में छोटे मकान, गर्मी और पड़ोसियों से कटाव",
+      "व्यंग्य :: शहरी जीवन में आत्मीयता की कमी"
+     ]
+    },
+    {
+     "id": "hin-09",
+     "book": "malhar",
+     "no": 9,
+     "title": "आदमी का अनुपात",
+     "section": "कविता",
+     "topics": [
+      "भावार्थ",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "गिरिजाकुमार माथुर की कविता — विशाल ब्रह्मांड में मनुष्य बहुत छोटा है, फिर भी वह आपस में ईर्ष्या, अहंकार और बँटवारे में उलझा है।",
+     "keyPoints": [
+      "कवि :: गिरिजाकुमार माथुर",
+      "मूल भाव :: ब्रह्मांड की तुलना में मनुष्य की लघुता और उसके अहंकार पर व्यंग्य",
+      "संदेश :: मनुष्य को भेदभाव छोड़कर मिल-जुलकर रहना चाहिए"
+     ]
+    },
+    {
+     "id": "hin-10",
+     "book": "malhar",
+     "no": 10,
+     "title": "तरुण के स्वप्न",
+     "section": "पत्र / भाषण",
+     "topics": [
+      "विषयवस्तु",
+      "प्रश्नोत्तर"
+     ],
+     "summary": "नेताजी सुभाषचंद्र बोस के विचार — युवाओं को बड़े सपने देखने, देश-सेवा और त्याग के लिए प्रेरित करना।",
+     "keyPoints": [
+      "लेखक :: नेताजी सुभाषचंद्र बोस",
+      "मूल भाव :: युवाओं में देशप्रेम, आत्मविश्वास और त्याग की भावना",
+      "आज़ाद हिंद फ़ौज :: नेताजी द्वारा नेतृत्व की गई सेना"
+     ]
+    },
+    {
+     "id": "hin-v01",
+     "book": "vyakaran",
+     "no": 1,
+     "title": "संज्ञा, सर्वनाम, विशेषण",
+     "section": "व्याकरण",
+     "topics": [
+      "संज्ञा के भेद",
+      "सर्वनाम के भेद",
+      "विशेषण के भेद"
+     ],
+     "summary": "शब्दों के भेद — संज्ञा, सर्वनाम और विशेषण तथा उनके प्रकार।",
+     "keyPoints": [
+      "संज्ञा :: किसी व्यक्ति, वस्तु, स्थान या भाव का नाम",
+      "संज्ञा के भेद :: व्यक्तिवाचक, जातिवाचक, भाववाचक (द्रव्यवाचक, समूहवाचक भी)",
+      "सर्वनाम :: संज्ञा के स्थान पर आने वाले शब्द — मैं, तुम, वह",
+      "सर्वनाम के छह भेद :: पुरुषवाचक, निश्चयवाचक, अनिश्चयवाचक, संबंधवाचक, प्रश्नवाचक, निजवाचक",
+      "विशेषण :: संज्ञा या सर्वनाम की विशेषता बताने वाले शब्द",
+      "विशेष्य :: जिसकी विशेषता बताई जाए"
+     ]
+    },
+    {
+     "id": "hin-v02",
+     "book": "vyakaran",
+     "no": 2,
+     "title": "क्रिया और काल",
+     "section": "व्याकरण",
+     "topics": [
+      "क्रिया के भेद",
+      "काल के भेद",
+      "वाच्य"
+     ],
+     "summary": "क्रिया (सकर्मक, अकर्मक) और काल (भूत, वर्तमान, भविष्य)।",
+     "keyPoints": [
+      "क्रिया :: काम का होना या करना बताने वाले शब्द",
+      "सकर्मक क्रिया :: जिसके साथ कर्म हो — राम फल खाता है",
+      "अकर्मक क्रिया :: जिसका कर्म न हो — बच्चा सोता है",
+      "काल :: क्रिया के होने का समय — भूत, वर्तमान, भविष्य",
+      "वाच्य :: कर्तृवाच्य, कर्मवाच्य, भाववाच्य"
+     ]
+    },
+    {
+     "id": "hin-v03",
+     "book": "vyakaran",
+     "no": 3,
+     "title": "संधि",
+     "section": "व्याकरण",
+     "topics": [
+      "स्वर संधि",
+      "व्यंजन संधि",
+      "विसर्ग संधि"
+     ],
+     "summary": "दो वर्णों के मेल से होने वाला परिवर्तन — संधि और संधि-विच्छेद।",
+     "keyPoints": [
+      "संधि :: दो निकटवर्ती वर्णों के मेल से होने वाला विकार",
+      "दीर्घ संधि :: विद्या + आलय = विद्यालय",
+      "गुण संधि :: सुर + इंद्र = सुरेंद्र",
+      "वृद्धि संधि :: सदा + एव = सदैव",
+      "यण संधि :: इति + आदि = इत्यादि",
+      "अयादि संधि :: ने + अन = नयन",
+      "विसर्ग संधि :: मनः + रथ = मनोरथ"
+     ]
+    },
+    {
+     "id": "hin-v04",
+     "book": "vyakaran",
+     "no": 4,
+     "title": "समास",
+     "section": "व्याकरण",
+     "topics": [
+      "समास के भेद",
+      "समास-विग्रह"
+     ],
+     "summary": "दो या अधिक शब्दों का संक्षिप्त रूप — समास और उसके छह भेद।",
+     "keyPoints": [
+      "समास :: दो या अधिक शब्दों को मिलाकर बना नया शब्द",
+      "अव्ययीभाव :: पहला पद अव्यय — यथाशक्ति, प्रतिदिन",
+      "तत्पुरुष :: दूसरा पद प्रधान — राजपुत्र (राजा का पुत्र)",
+      "कर्मधारय :: विशेषण-विशेष्य — नीलकमल",
+      "द्विगु :: पहला पद संख्यावाचक — चौराहा, त्रिलोक",
+      "द्वंद्व :: दोनों पद प्रधान — माता-पिता",
+      "बहुव्रीहि :: अन्य पद प्रधान — दशानन (रावण), लंबोदर (गणेश)"
+     ]
+    },
+    {
+     "id": "hin-v05",
+     "book": "vyakaran",
+     "no": 5,
+     "title": "उपसर्ग और प्रत्यय",
+     "section": "व्याकरण",
+     "topics": [
+      "उपसर्ग",
+      "प्रत्यय"
+     ],
+     "summary": "शब्द के आरंभ में जुड़ने वाले उपसर्ग और अंत में जुड़ने वाले प्रत्यय।",
+     "keyPoints": [
+      "उपसर्ग :: शब्द के आरंभ में जुड़कर अर्थ बदलता है — प्र + हार = प्रहार",
+      "प्रत्यय :: शब्द के अंत में जुड़ता है — मीठा + आस = मिठास",
+      "अनु :: अनुशासन, अनुकरण",
+      "अ / अन :: अज्ञान, अनपढ़",
+      "-ता :: सुंदरता, मानवता",
+      "-इक :: धार्मिक, सामाजिक"
+     ]
+    },
+    {
+     "id": "hin-v06",
+     "book": "vyakaran",
+     "no": 6,
+     "title": "मुहावरे, लोकोक्तियाँ और शब्द-भंडार",
+     "section": "व्याकरण",
+     "topics": [
+      "मुहावरे",
+      "लोकोक्तियाँ",
+      "पर्यायवाची",
+      "विलोम",
+      "अनेक शब्दों के लिए एक शब्द"
+     ],
+     "summary": "मुहावरे और लोकोक्तियाँ, पर्यायवाची, विलोम शब्द तथा वाक्यांश के लिए एक शब्द।",
+     "keyPoints": [
+      "आँख का तारा :: बहुत प्यारा",
+      "नौ दो ग्यारह होना :: भाग जाना",
+      "अधजल गगरी छलकत जाय :: कम ज्ञान वाला अधिक दिखावा करता है",
+      "सूर्य के पर्यायवाची :: रवि, दिनकर, भानु, दिवाकर",
+      "जल के पर्यायवाची :: नीर, पानी, अंबु, तोय",
+      "जो ईश्वर में विश्वास रखे :: आस्तिक",
+      "उन्नति का विलोम :: अवनति"
+     ]
+    },
+    {
+     "id": "hin-l01",
+     "book": "lekhan",
+     "no": 1,
+     "title": "पत्र-लेखन",
+     "section": "लेखन",
+     "topics": [
+      "औपचारिक पत्र",
+      "अनौपचारिक पत्र"
+     ],
+     "summary": "औपचारिक (प्रधानाचार्य, संपादक आदि को) तथा अनौपचारिक (मित्र, परिवार) पत्रों का प्रारूप।",
+     "keyPoints": [
+      "औपचारिक पत्र :: प्रेषक का पता, दिनांक, प्राप्तकर्ता, विषय, संबोधन, विषय-वस्तु, धन्यवाद, भवदीय/भवदीया",
+      "अनौपचारिक पत्र :: पता, दिनांक, संबोधन (प्रिय मित्र / पूज्य पिताजी), कुशल-क्षेम, विषय, समापन",
+      "औपचारिक संबोधन :: महोदय / महोदया",
+      "पिता को पत्र का संबोधन :: पूज्य पिताजी, सादर चरण-स्पर्श"
+     ]
+    },
+    {
+     "id": "hin-l02",
+     "book": "lekhan",
+     "no": 2,
+     "title": "अनुच्छेद, सूचना और संदेश लेखन",
+     "section": "लेखन",
+     "topics": [
+      "अनुच्छेद",
+      "सूचना",
+      "संदेश"
+     ],
+     "summary": "किसी विषय पर संक्षिप्त अनुच्छेद, सूचना-पट के लिए सूचना और संदेश लिखना।",
+     "keyPoints": [
+      "अनुच्छेद :: एक विषय पर 80–100 शब्दों का सुगठित लेख",
+      "सूचना :: संस्था का नाम, 'सूचना', दिनांक, शीर्षक, विषय-वस्तु, नाम/पद",
+      "संदेश :: दिनांक, समय, संबोधन, संदेश, नाम"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sanskrit",
+   "name": "Sanskrit",
+   "nameLocal": "संस्कृतम्",
+   "icon": "ॐ",
+   "color": "#c9a227",
+   "language": true,
+   "optional": true,
+   "books": [
+    {
+     "id": "deepakam",
+     "title": "दीपकम् (पाठ्यपुस्तक)"
+    },
+    {
+     "id": "s-vyakaranam",
+     "title": "व्याकरणम्"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "san-01",
+     "book": "deepakam",
+     "no": 1,
+     "title": "संगच्छध्वं संवदध्वम्",
+     "topics": [
+      "श्लोकार्थः",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "ऋग्वेद का संज्ञान-सूक्त — साथ चलो, साथ बोलो, तुम्हारे मन एक हों; एकता का संदेश।",
+     "keyPoints": [
+      "स्रोत :: ऋग्वेदः (संज्ञान-सूक्तम्)",
+      "संगच्छध्वम् :: साथ-साथ चलो",
+      "संवदध्वम् :: साथ-साथ बोलो",
+      "सं वो मनांसि जानताम् :: तुम्हारे मन एक समान विचार करें",
+      "मूल भाव :: एकता और सामंजस्य"
+     ]
+    },
+    {
+     "id": "san-02",
+     "book": "deepakam",
+     "no": 2,
+     "title": "अल्पानामपि वस्तूनां संहतिः कार्यसाधिका",
+     "topics": [
+      "कथा",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "छोटी-छोटी वस्तुओं का संगठन भी बड़ा कार्य सिद्ध करता है — एकता की शक्ति।",
+     "keyPoints": [
+      "अर्थ :: छोटी वस्तुओं का समूह भी कार्य सिद्ध करने वाला होता है",
+      "संहतिः :: एकता / संगठन",
+      "उदाहरण :: तृणों से बनी रस्सी हाथी को भी बाँध लेती है"
+     ]
+    },
+    {
+     "id": "san-03",
+     "book": "deepakam",
+     "no": 3,
+     "title": "सुभाषितरसं पीत्वा जीवनं सफलं कुरु",
+     "topics": [
+      "सुभाषितानि",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "जीवनोपयोगी सुभाषित — विद्या, परिश्रम, सत्संग और मधुर वाणी का महत्त्व।",
+     "keyPoints": [
+      "सुभाषितम् :: सुंदर ढंग से कहा गया उपदेशात्मक वचन",
+      "उद्यमेन हि सिध्यन्ति :: कार्याणि न मनोरथैः — कार्य परिश्रम से सिद्ध होते हैं, इच्छा मात्र से नहीं",
+      "विद्याधनं सर्वधनप्रधानम् :: विद्या सबसे श्रेष्ठ धन है"
+     ]
+    },
+    {
+     "id": "san-04",
+     "book": "deepakam",
+     "no": 4,
+     "title": "प्रणम्यो देशभक्तोऽयं गोपबन्धुर्महामनाः",
+     "topics": [
+      "जीवनी",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "ओडिशा के महान देशभक्त, समाजसेवी और शिक्षाविद् उत्कलमणि गोपबन्धु दास का जीवन-परिचय।",
+     "keyPoints": [
+      "गोपबन्धु दास :: ओडिशा के समाजसेवी और स्वतंत्रता सेनानी",
+      "उपाधि :: उत्कलमणि",
+      "सत्यवादी विद्यालय :: पुरी के निकट साखीगोपाल में स्थापित",
+      "'समाज' :: उनके द्वारा आरंभ किया गया समाचार-पत्र"
+     ]
+    },
+    {
+     "id": "san-05",
+     "book": "deepakam",
+     "no": 5,
+     "title": "गीता सुगीता कर्तव्या",
+     "topics": [
+      "श्लोकार्थः",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "श्रीमद्भगवद्गीता के चुने हुए श्लोक — कर्म, समत्व और कर्तव्य का उपदेश।",
+     "keyPoints": [
+      "गीता :: महाभारत के भीष्मपर्व का अंश; 18 अध्याय, 700 श्लोक",
+      "उपदेशक :: श्रीकृष्ण, श्रोता :: अर्जुन",
+      "कर्मण्येवाधिकारस्ते :: मा फलेषु कदाचन — कर्म पर अधिकार है, फल पर नहीं",
+      "योगः कर्मसु कौशलम् :: कर्मों में कुशलता ही योग है"
+     ]
+    },
+    {
+     "id": "san-06",
+     "book": "deepakam",
+     "no": 6,
+     "title": "डिजिभारतम् — युगपरिवर्तनम्",
+     "topics": [
+      "पाठबोधः",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "डिजिटल भारत — तकनीक से जीवन, शिक्षा, बैंकिंग और शासन में आए परिवर्तन।",
+     "keyPoints": [
+      "डिजिभारतम् :: डिजिटल इंडिया अभियान",
+      "युगपरिवर्तनम् :: युग का बदलाव",
+      "लाभाः :: ऑनलाइन भुगतान, ई-शिक्षा, पारदर्शिता"
+     ]
+    },
+    {
+     "id": "san-07",
+     "book": "deepakam",
+     "no": 7,
+     "title": "मञ्जुलमञ्जूषा सुन्दरसुरभाषा",
+     "verify": true,
+     "topics": [
+      "पाठबोधः"
+     ],
+     "summary": "संस्कृत भाषा की सुंदरता और महत्त्व पर गीत।",
+     "keyPoints": [
+      "सुरभाषा :: देवभाषा — संस्कृत",
+      "मञ्जूषा :: पिटारी / संदूक"
+     ],
+     "questionsPending": true
+    },
+    {
+     "id": "san-08",
+     "book": "deepakam",
+     "no": 8,
+     "title": "पश्यत कोणमैशान्यं भारतस्य मनोहरम्",
+     "topics": [
+      "पाठबोधः",
+      "प्रश्नोत्तराणि"
+     ],
+     "summary": "भारत के मनोहर ईशान (उत्तर-पूर्वी) कोण — पूर्वोत्तर के सात (और सिक्किम सहित आठ) राज्यों की प्रकृति और संस्कृति।",
+     "keyPoints": [
+      "ऐशान्यम् :: ईशान कोण — उत्तर-पूर्व दिशा",
+      "सप्तभगिन्यः :: 'सात बहनें' — पूर्वोत्तर के सात राज्य",
+      "राज्य :: असम, अरुणाचल, नागालैंड, मणिपुर, मिज़ोरम, त्रिपुरा, मेघालय (+ सिक्किम)"
+     ]
+    },
+    {
+     "id": "san-09",
+     "book": "deepakam",
+     "no": 9,
+     "title": "कोऽरुक्?",
+     "verify": true,
+     "topics": [
+      "कथा"
+     ],
+     "summary": "कौन स्वस्थ है? — स्वास्थ्य-संबंधी आचरण (हितभुक्, मितभुक्, ऋतभुक्) का संदेश।",
+     "keyPoints": [
+      "अरुक् :: रोगरहित / स्वस्थ",
+      "हितभुक्, मितभुक्, ऋतभुक् :: हितकारी, सीमित और न्यायपूर्वक अर्जित भोजन करने वाला स्वस्थ रहता है"
+     ],
+     "questionsPending": true
+    },
+    {
+     "id": "san-12",
+     "book": "deepakam",
+     "no": 12,
+     "title": "सम्यग्वर्णप्रयोगेण ब्रह्मलोके महीयते",
+     "topics": [
+      "वर्णविचारः"
+     ],
+     "summary": "वर्णों के शुद्ध उच्चारण और प्रयोग का महत्त्व।",
+     "keyPoints": [
+      "शुद्ध उच्चारण :: शब्द और अर्थ की रक्षा करता है",
+      "वर्णः :: अक्षर / ध्वनि"
+     ],
+     "questionsPending": true
+    },
+    {
+     "id": "san-13",
+     "book": "deepakam",
+     "no": 13,
+     "title": "वर्णोच्चारण-शिक्षा",
+     "topics": [
+      "उच्चारणस्थानानि"
+     ],
+     "summary": "वर्णों के उच्चारण-स्थान — कण्ठ, तालु, मूर्धा, दन्त, ओष्ठ, नासिका।",
+     "keyPoints": [
+      "कण्ठ्य :: अ, आ, क-वर्ग, ह, विसर्ग",
+      "तालव्य :: इ, ई, च-वर्ग, य, श",
+      "मूर्धन्य :: ऋ, ट-वर्ग, र, ष",
+      "दन्त्य :: लृ, त-वर्ग, ल, स",
+      "ओष्ठ्य :: उ, ऊ, प-वर्ग",
+      "नासिक्य :: ङ, ञ, ण, न, म (नासिका भी)"
+     ]
+    },
+    {
+     "id": "san-v01",
+     "book": "s-vyakaranam",
+     "no": 1,
+     "title": "शब्दरूपाणि",
+     "topics": [
+      "अकारान्त पुंलिङ्ग",
+      "आकारान्त स्त्रीलिङ्ग",
+      "अकारान्त नपुंसकलिङ्ग",
+      "सर्वनाम"
+     ],
+     "summary": "बालक, लता, फल तथा अस्मद्, युष्मद्, तद् के रूप — विभक्ति और वचन।",
+     "keyPoints": [
+      "विभक्तयः :: सात विभक्तियाँ + सम्बोधन",
+      "वचनानि :: एकवचन, द्विवचन, बहुवचन",
+      "बालक (प्रथमा) :: बालकः, बालकौ, बालकाः",
+      "लता (प्रथमा) :: लता, लते, लताः",
+      "फल (प्रथमा) :: फलम्, फले, फलानि",
+      "अस्मद् (प्रथमा) :: अहम्, आवाम्, वयम्"
+     ]
+    },
+    {
+     "id": "san-v02",
+     "book": "s-vyakaranam",
+     "no": 2,
+     "title": "धातुरूपाणि",
+     "topics": [
+      "लट् लकार",
+      "लङ् लकार",
+      "लृट् लकार",
+      "लोट् लकार"
+     ],
+     "summary": "पठ्, गम्, भू आदि धातुओं के रूप — लकार, पुरुष और वचन।",
+     "keyPoints": [
+      "लट् लकारः :: वर्तमान काल",
+      "लङ् लकारः :: भूतकाल (अनद्यतन)",
+      "लृट् लकारः :: भविष्यत् काल",
+      "लोट् लकारः :: आज्ञा / प्रार्थना",
+      "पठ् (लट्, प्रथम पुरुष) :: पठति, पठतः, पठन्ति",
+      "पुरुषाः :: प्रथम, मध्यम, उत्तम"
+     ]
+    },
+    {
+     "id": "san-v03",
+     "book": "s-vyakaranam",
+     "no": 3,
+     "title": "सन्धिः, सङ्ख्या, प्रत्ययाः",
+     "topics": [
+      "स्वरसन्धिः",
+      "सङ्ख्या",
+      "प्रत्ययाः",
+      "उपपदविभक्तयः"
+     ],
+     "summary": "स्वर-सन्धि, संस्कृत संख्याएँ, क्त्वा-ल्यप्-तुमुन् प्रत्यय और उपपद-विभक्तियाँ।",
+     "keyPoints": [
+      "क्त्वा :: 'करके' — पठित्वा, गत्वा",
+      "ल्यप् :: उपसर्ग सहित 'करके' — आगत्य, प्रणम्य",
+      "तुमुन् :: 'के लिए' — पठितुम्, गन्तुम्",
+      "सह के योग में :: तृतीया विभक्ति — रामेण सह",
+      "नमः के योग में :: चतुर्थी — गुरवे नमः",
+      "एकः, द्वौ, त्रयः :: एक, दो, तीन (पुंलिङ्ग)"
+     ]
+    }
+   ]
+  }
+ ]
+}

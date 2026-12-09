@@ -1,0 +1,9 @@
+{
+  "name": "Class 8 Test Prep (CBSE)",
+  "short_name": "Class 8 Prep",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#4f7cff",
+  "icons": []
+}
