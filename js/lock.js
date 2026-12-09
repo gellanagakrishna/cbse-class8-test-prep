@@ -12,6 +12,7 @@
   // --- managed by tools/users.js ---
   var USERS = [];
   // ----------------------------------
+  var APP_VERSION = "4"; // bump on every release so browsers fetch fresh files
   var ROUNDS = 20000;
   var KEY = "cbse8-session";
   var APP_SCRIPTS = ["data/bundle.js", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];
@@ -68,7 +69,7 @@
     (function next() {
       if (i >= APP_SCRIPTS.length) return;
       var s = document.createElement("script");
-      s.src = APP_SCRIPTS[i++]; s.onload = next;
+      s.src = APP_SCRIPTS[i++] + "?v=" + APP_VERSION; s.onload = next;
       s.onerror = function () { document.getElementById("main").innerHTML = '<div class="card"><p>Could not load the app. Check your connection and reload.</p></div>'; };
       document.body.appendChild(s);
     })();
