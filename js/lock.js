@@ -14,7 +14,7 @@
     {"id":"hiya","salt":"04bb6a1a5324637d3527bc29","hash":"331e87c5e87f688212c08263a7a4f8c859705f32832bcabcab24acf3ce696c6e"}
   ];
   // ----------------------------------
-  var APP_VERSION = "5"; // bump on every release so browsers fetch fresh files
+  var APP_VERSION = "6"; // bump on every release so browsers fetch fresh files
   var ROUNDS = 20000;
   var KEY = "cbse8-session";
   var APP_SCRIPTS = ["data/bundle.js", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];

@@ -469,6 +469,12 @@
       default: return notFound();
     }
   }
+  if (window.CBSE_USER && window.lockApp) {
+    const b = document.createElement("button"); b.className = "logout"; b.id = "logout"; b.title = "Log out";
+    b.innerHTML = `<span class="who">👤 ${esc(window.CBSE_USER.charAt(0).toUpperCase() + window.CBSE_USER.slice(1))}</span> Log out`;
+    b.addEventListener("click", async () => { if (await ask("Log out of this device? Your progress stays saved for next time.")) window.lockApp(); });
+    $(".top-actions").appendChild(b);
+  }
   route(); loadKatex();
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
 })();
