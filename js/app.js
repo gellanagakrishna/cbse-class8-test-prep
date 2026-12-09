@@ -37,7 +37,7 @@
   const ring = (v, label) => { const r = 34, c = 2 * Math.PI * r; return `<svg class="ring" viewBox="0 0 84 84"><circle cx="42" cy="42" r="${r}" class="ring-bg"/><circle cx="42" cy="42" r="${r}" class="ring-fg" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - Math.min(1, v / 100))}"/><text x="42" y="47" text-anchor="middle">${label}</text></svg>`; };
   const accColor = (a) => (a == null ? "var(--muted)" : a >= 75 ? "var(--ok)" : a >= 50 ? "var(--warn)" : "var(--bad)");
   function page(title, inner, back) {
-    main.innerHTML = `<div class="page"><div class="page-head">${back ? `<a class="back" href="${back}">←</a>` : ""}<h1${L(title)}>${esc(title)}</h1></div>${inner}</div>`;
+    main.innerHTML = `<div class="page"><div class="page-head">${back ? `<a class="back" href="${back}">←</a>` : ""}<h1${L(title)}>${esc(title)}</h1><a class="btn sm alt home-btn" href="#/" title="Go to the home dashboard">🏠 Home</a></div>${inner}</div>`;
     window.scrollTo(0, 0);
   }
   function subjectSelect(id, selected, includeAll) {
@@ -64,7 +64,10 @@
     const weak = E.weakTopics(S().attempts, 3);
     const nextExam = S().exams.filter((e) => e.date >= dayKey()).sort((a, b) => a.date.localeCompare(b.date))[0];
     const mistakes = Object.keys(S().mistakes).length;
-    main.innerHTML = `<div class="page">
+    let run = T; if (!run) { try { run = JSON.parse(SS.get(TKEY)); } catch (e) { run = null; } }
+    const runLeft = run ? run.durationSec - (Date.now() - run.start) / 1000 : 0;
+    const resume = run ? `<div class="card resume"><div><b>⏸ Test in progress</b><div class="small muted"><span${L(run.title)}>${esc(run.title)}</span> · ${run.taken != null ? "written answers to check" : runLeft > 0 ? fmtTime(runLeft) + " left" : "time is up"}</div></div><a class="btn" href="${run.taken != null ? "#/selfcheck" : "#/test"}">Continue test</a></div>` : "";
+    main.innerHTML = `<div class="page">${resume}
       <div class="hero"><div><h1>${name ? `Hi ${esc(name)}! 👋` : "Hi there! 👋"}</h1><p class="muted">Class 8 · CBSE · NCERT ${esc(E.SYL.version)}</p>
       <div class="stats"><span class="stat">🔥 <b>${st.current}</b> day streak</span><span class="stat">🏆 best ${st.best}</span>${nextExam ? `<span class="stat">📅 ${esc(subjName(nextExam.subject))} exam in <b>${Math.round((parseDay(nextExam.date) - parseDay(dayKey())) / 864e5)}</b> days</span>` : ""}</div></div>
       <div class="goal">${ring(pct(st.today, goal), `${st.today}/${goal}`)}<div class="small muted">Daily goal</div></div></div>
@@ -207,9 +210,10 @@
     if (!T) { try { T = JSON.parse(SS.get(TKEY)); } catch (e) { T = null; } }
     if (!T) return nav("#/tests");
     const total = T.items.reduce((a, b) => a + b.marks, 0);
-    main.innerHTML = `<div class="page test"><div class="test-head"><div><b${L(T.title)}>${esc(T.title)}</b><div class="small muted">${T.items.length} questions · ${total} marks</div></div><div class="timer" id="timer"></div><button class="btn sm" id="submit">Submit</button></div>
+    main.innerHTML = `<div class="page test"><div class="test-head"><div><b${L(T.title)}>${esc(T.title)}</b><div class="small muted">${T.items.length} questions · ${total} marks</div></div><div class="timer" id="timer"></div><div class="test-actions"><button class="btn sm alt" id="thome" title="Go to the home dashboard">🏠 Home</button><button class="btn sm" id="submit">Submit</button></div></div>
       <div class="palette" id="palette"></div><div id="secinfo" class="secinfo"></div><div id="tq"></div>
       <div class="btnrow"><button class="btn alt" id="prev">← Prev</button><button class="btn alt" id="flag">⚑ Mark for review</button><button class="btn" id="nxt">Next →</button></div></div>`;
+    $("#thome").addEventListener("click", async () => { if (await ask("Leave the test and go to the home screen? Your answers are saved and you can continue from Home, but the timer keeps running.")) nav("#/"); });
     $("#prev").addEventListener("click", () => go(T.idx - 1)); $("#nxt").addEventListener("click", () => go(T.idx + 1));
     $("#flag").addEventListener("click", () => { T.flags[T.idx] = !T.flags[T.idx]; persist(); palette(); });
     $("#submit").addEventListener("click", () => { const un = T.items.filter((_, i) => !answered(i)).length; ask(un ? `${un} question(s) unanswered. Submit anyway?` : "Submit your test?").then((y) => y && submitTest()); });
@@ -419,14 +423,15 @@
       <label>Parent-view PIN (optional) <input id="spin" inputmode="numeric" value="${esc(st.parentPin)}"></label>
       <button class="btn" id="ssave">Save</button></div>
       <div class="card"><h3>Your data</h3><p class="muted small">Everything is stored only on this device (browser local storage). Export a backup to move to another device.</p>
-      <div class="btnrow"><button class="btn alt" id="sexp">Export backup</button><label class="btn alt">Import backup<input type="file" id="simp" accept="application/json" hidden></label><button class="btn danger" id="sreset">Reset all progress</button></div></div>
+      <div class="btnrow"><button class="btn alt" id="sexp">Export backup</button><label class="btn alt">Import backup<input type="file" id="simp" accept="application/json" hidden></label><button class="btn danger" id="sreset">Reset all progress</button></div>${window.lockApp ? `<div class="btnrow"><button class="btn alt" id="slock">🔒 Sign out${window.CBSE_USER ? " (" + esc(window.CBSE_USER) + ")" : ""}</button></div>` : ""}</div>
       <div class="card small muted">Question bank: ${E.DATA.questions.length} questions · built ${new Date(E.DATA.builtAt).toLocaleString("en-IN")} · syllabus ${esc(E.SYL.version)}. ${esc(E.SYL.note)}</div>`, "#/");
     $("#ssave").addEventListener("click", () => {
       Object.assign(st, { name: $("#sname").value.trim(), theme: $("#stheme").value, dailyGoal: Math.max(5, +$("#sgoal").value || 20), parentPin: $("#spin").value.trim() });
       $$("[data-lang]").forEach((c) => (st.languages[c.dataset.lang] = c.checked)); E.save(); applyTheme(); toast("Saved ✔");
     });
     $("#sexp").addEventListener("click", () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(S())], { type: "application/json" })); a.download = `cbse8-progress-${dayKey()}.json`; a.click(); });
-    $("#simp").addEventListener("change", async (e) => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.attempts) throw 0; localStorage.setItem("cbse8-prep-v1", JSON.stringify(d)); location.reload(); } catch (err) { toast("That file is not a valid backup."); } });
+    $("#simp").addEventListener("change", async (e) => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.attempts) throw 0; localStorage.setItem(window.CBSE_USER ? "cbse8-prep-v1:" + window.CBSE_USER : "cbse8-prep-v1", JSON.stringify(d)); location.reload(); } catch (err) { toast("That file is not a valid backup."); } });
+    $("#slock")?.addEventListener("click", () => window.lockApp());
     $("#sreset").addEventListener("click", async () => { if (await ask("Delete ALL progress, tests and settings on this device? This cannot be undone.")) { E.reset(); nav("#/"); } });
   }
 

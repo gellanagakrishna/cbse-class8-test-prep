@@ -50,7 +50,7 @@
   }
 
   /* ---------------- Storage ---------------- */
-  const KEY = "cbse8-prep-v1";
+  const KEY = window.CBSE_USER ? "cbse8-prep-v1:" + window.CBSE_USER : "cbse8-prep-v1";
   const defaults = () => ({
     settings: { name: "", theme: "auto", languages: { hindi: true, sanskrit: true }, dailyGoal: 20, parentPin: "" },
     attempts: [], tests: [], mistakes: {}, done: {}, exams: [], planDone: {}, badges: [], genQs: {}

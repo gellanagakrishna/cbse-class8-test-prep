@@ -87,6 +87,20 @@ The compact format is designed to be produced by a script or an LLM:
 
 For numeric practice you can also add **generators** in `js/generators.js`. A generator is a function `(rng) => question` keyed by chapter id. The build uses them (with a fixed seed) to top up chapters below 15 questions. In practice mode, the **✨ More like this** button uses them to make fresh variants.
 
+## Sign-in (user ID and password)
+
+When `js/lock.js` lists at least one user, the app shows a sign-in screen before it loads. Each user gets their own progress on the device, and **Settings → Sign out** returns to the sign-in screen.
+
+```
+node tools/users.js add <id>          # asks for the password twice (hidden)
+node tools/users.js remove <id>
+node tools/users.js list
+```
+
+Then bump `VERSION` in `sw.js`, commit and push. Passwords are never stored, only salted SHA-256 hashes (20,000 rounds).
+
+This is a simple lock for a static site: it keeps casual visitors out, but the code and questions are readable in the public repository. For real access control, host the app behind a login such as Cloudflare Access.
+
 ## How things work
 
 - **Syllabus completion:** a chapter counts as done when it is ticked on the subject page, or when 60% of its questions have been attempted.
