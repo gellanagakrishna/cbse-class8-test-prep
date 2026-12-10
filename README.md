@@ -38,7 +38,7 @@ Edit `data/syllabus.json`. Each chapter looks like:
 - `id` must be unique; questions refer to it.
 - `keyPoints` use `Term :: meaning`. These become the key-terms list and the flashcards.
 - Optional flags: `"verify": true` shows a *verify* tag (title not yet confirmed against NCERT); `"questionsPending": true` stops the build warning that a chapter has fewer than 15 questions.
-- Languages: subjects with `"language": true` can be switched on/off in Settings (Sanskrit is marked optional).
+- Languages: subjects with `"language": true` can be switched on/off in Settings (Marathi and Sanskrit are marked optional).
 - Test blueprints (sections, marks, durations) are in `examPatterns`.
 
 Then run:
@@ -120,5 +120,6 @@ This is a simple lock for a static site: it keeps casual visitors out, but the c
 
 - Chapters follow the new NCERT Grade 8 books: *Ganita Prakash* (Parts 1 & 2), *Curiosity*, *Exploring Society: India and Beyond* (Parts 1 & 2), *Poorvi*, *Malhar*, *Deepakam*. Titles were checked against public chapter listings, not the official PDFs. Items tagged **verify** in particular should be confirmed at ncert.nic.in.
 - **Social Science Part 2:** only chapters 1, 6, 7 and 8 are included. Add chapters 2–5 from the textbook.
+- **Marathi:** follows Balbharati *Marathi Sulabhbharati, Class 8 (second language)*, 2018 edition (2022 reprint), as used in CBSE schools in Maharashtra: 13 lessons plus grammar (वाक्यप्रकार, शब्दांच्या जाती, विरामचिन्हे, शब्दसंपत्ती) and उपयोजित लेखन, 273 questions written from the textbook.
 - **Not yet seeded (`questionsPending`):** eight *Poorvi* reader chapters, *Magnifying Glass*, Hindi *मत बाँधो*, and Sanskrit chapters 7, 9 and 12. The content of these lessons couldn't be verified, so no questions were invented for them. Add questions once you have the textbook.
 - Every other chapter has at least 15 questions. In total there are about 1,270 questions across all types and difficulties.
