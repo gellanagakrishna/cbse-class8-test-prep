@@ -119,7 +119,9 @@ This is a simple lock for a static site: it keeps casual visitors out, but the c
 ## Content status
 
 - Chapters follow the new NCERT Grade 8 books: *Ganita Prakash* (Parts 1 & 2), *Curiosity*, *Exploring Society: India and Beyond* (Parts 1 & 2), *Poorvi*, *Malhar*, *Deepakam*. Titles were checked against public chapter listings, not the official PDFs. Items tagged **verify** in particular should be confirmed at ncert.nic.in.
-- **Social Science Part 2:** only chapters 1, 6, 7 and 8 are included. Add chapters 2–5 from the textbook.
+- **Social Science Part 2:** all 8 chapters. Chapters 2–5 (India's Long Road to Independence; A Journey Through Indian Architecture; The Role of the Judiciary in Our Society; Citizenship: Rights and Duties) were written from the official NCERT PDFs (First Edition, June 2026).
+- **School alignment:** chapter lists match the Class 8 syllabus page of Orchids The International School (Maths 14, Science 13, English *Poorvi* 15, Hindi *Malhar* 10, SST Parts 1 & 2).
 - **Marathi:** follows Balbharati *Marathi Sulabhbharati, Class 8 (second language)*, 2018 edition (2022 reprint), as used in CBSE schools in Maharashtra: 13 lessons plus grammar (वाक्यप्रकार, शब्दांच्या जाती, विरामचिन्हे, शब्दसंपत्ती) and उपयोजित लेखन, 273 questions written from the textbook.
-- **Not yet seeded (`questionsPending`):** eight *Poorvi* reader chapters, *Magnifying Glass*, Hindi *मत बाँधो*, and Sanskrit chapters 7, 9 and 12. The content of these lessons couldn't be verified, so no questions were invented for them. Add questions once you have the textbook.
-- Every other chapter has at least 15 questions. In total there are about 1,270 questions across all types and difficulties.
+- **Poorvi and Malhar:** every reader chapter now has questions, written from the official NCERT 2026-27 reprint PDFs, including *The Cherry Tree*, *Magnifying Glass* and *मत बाँधो*.
+- **Not yet seeded (`questionsPending`):** Sanskrit chapters 7, 9 and 12. The content of these lessons couldn't be verified, so no questions were invented for them.
+- Every other chapter has at least 15 questions. In total there are about 1,790 questions across all types and difficulties.

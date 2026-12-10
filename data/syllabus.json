@@ -978,6 +978,118 @@
      ]
     },
     {
+     "id": "sst2-02",
+     "book": "es2",
+     "no": 2,
+     "section": "History",
+     "title": "India's Long Road to Independence",
+     "topics": [
+      "Early resistance",
+      "Nationalist leaders",
+      "Partition of Bengal and Swadeshi",
+      "Gandhian movements",
+      "World War II and INA",
+      "Partition and Independence"
+     ],
+     "summary": "India's freedom struggle from 1857 to 1947: early resistance (Kukas, Birsa Munda), Lal-Bal-Pal, Swadeshi and boycott, Gandhi's mass movements, the INA, Quit India, Partition and the integration of princely states.",
+     "keyPoints": [
+      "Kuka/Namdhari Movement :: Baba Ram Singh, Punjab; boycotted foreign goods early",
+      "Ulgulaan (1899–1900) :: Birsa Munda's tribal uprising",
+      "Partition of Bengal (1905) :: Curzon's 'divide and rule'; led to Swadeshi and Boycott",
+      "Lal-Bal-Pal :: Lala Lajpat Rai, Bal Gangadhar Tilak (Kesari), Bipin Chandra Pal",
+      "Salt March (1930) :: Civil Disobedience against the salt monopoly",
+      "Gandhi–Irwin Pact (1931) :: Congress suspended civil disobedience, attended Round Table",
+      "Poona Pact :: reserved seats for Depressed Classes instead of separate electorates",
+      "INA (1943) :: formed by Subhas Chandra Bose in Singapore",
+      "Quit India (1942) :: 'Do or Die'",
+      "Radcliffe Line :: drawn in five weeks; split Punjab and Bengal",
+      "Sardar Patel :: 'Iron Man', integrated 560+ princely states"
+     ]
+    },
+    {
+     "id": "sst2-03",
+     "book": "es2",
+     "no": 3,
+     "section": "Culture and Heritage",
+     "title": "A Journey Through Indian Architecture",
+     "topics": [
+      "Harappan and early architecture",
+      "Stupas and rock-cut caves",
+      "Water structures",
+      "Temple architecture",
+      "Mosques, forts and palaces"
+     ],
+     "summary": "A tour of Indian architecture: Harappan cities, stupas, rock-cut caves, stepwells and reservoirs, classical temples, Indo-Islamic mosques, and forts and palaces.",
+     "keyPoints": [
+      "Dholavira :: Harappan city built largely of stone, with reservoirs",
+      "Stupa :: dome holding relics; Sanchi stupa patronised by Aśhoka; gateways = toraṇas",
+      "Udayagiri–Khandagiri :: early rock-cut caves for Jain monks (Odisha)",
+      "Ellora Cave 10 :: Buddha seated before a stupa; Kailāśha Temple carved from one rock",
+      "Rani ki Vav :: stepwell in Gujarat",
+      "Garbhagṛiha :: sanctum; maṇḍapa = pillared hall; gopuram = entrance tower",
+      "Śhikhara (north) / Vimāna (south) :: tower above the sanctum",
+      "Bṛihadīśhvara Temple :: Thanjavur, Rājarāja Chola I, c. 1010",
+      "Dilwara :: Jain marble temples, Mount Abu",
+      "Jama Masjid, Delhi :: India's largest mosque, built by Shah Jahan",
+      "Mehrangarh :: Jodhpur fort-palace of red sandstone"
+     ]
+    },
+    {
+     "id": "sst2-04",
+     "book": "es2",
+     "no": 4,
+     "section": "Governance and Democracy",
+     "title": "The Role of the Judiciary in Our Society",
+     "topics": [
+      "Law and justice",
+      "Structure of courts",
+      "Supreme Court",
+      "High Courts and subordinate courts",
+      "Alternative dispute resolution",
+      "Digital courts"
+     ],
+     "summary": "Why justice matters, how India's unified court system is organised, the Supreme Court's jurisdictions and PILs, High Courts, tribunals, digital courts and alternative dispute resolution.",
+     "keyPoints": [
+      "Substantive justice :: is the outcome fair?",
+      "Procedural justice :: everyone gets a full hearing; innocent until proved guilty",
+      "Hierarchy :: Supreme Court → High Courts → District/Subordinate Courts",
+      "Supreme Court :: est. 26 Jan 1950, Article 124; motto 'yato dharmastato jayah'",
+      "Judges' retirement :: Supreme Court 65, High Court 62",
+      "Article 32 / 226 :: writ petitions to Supreme Court / High Court",
+      "PIL :: first case by Kapila Hingorani for under-trial prisoners",
+      "Original jurisdiction (Art. 131) :: Centre–State and inter-State disputes",
+      "Advisory jurisdiction (Art. 143) :: opinion to the President",
+      "Bombay High Court :: Maharashtra, Goa, Dadra & Nagar Haveli and Daman & Diu",
+      "ADR :: arbitration, mediation, negotiation, Lok Adalat"
+     ]
+    },
+    {
+     "id": "sst2-05",
+     "book": "es2",
+     "no": 5,
+     "section": "Governance and Democracy",
+     "title": "Citizenship: Rights and Duties",
+     "topics": [
+      "Who is a citizen",
+      "Fundamental Rights",
+      "Inclusion",
+      "Fundamental Duties",
+      "Rights and duties"
+     ],
+     "summary": "What citizenship means legally and in daily life, the six Fundamental Rights, equality vs equity, the 11 Fundamental Duties, and why rights and duties go together.",
+     "keyPoints": [
+      "Citizen :: legal member of a country; a resident need not be a citizen",
+      "Six Fundamental Rights :: equality, freedom, against exploitation, religion, cultural & educational, constitutional remedies",
+      "Article 17 :: abolition of untouchability",
+      "Article 21A :: free and compulsory education, 6–14 years",
+      "Article 32 :: 'heart and soul of the Constitution' — Ambedkar",
+      "Equity :: giving each person the support they need",
+      "Childline :: 1098",
+      "Fundamental Duties :: Article 51A; added 1976; 11th added 2002",
+      "Ṛiṇa :: ancient idea of debts owed to ancestors, gurus, Nature"
+     ]
+    },
+    {
      "id": "sst2-06",
      "book": "es2",
      "no": 6,
@@ -1076,11 +1188,19 @@
      "section": "Unit 1: Wit and Wisdom",
      "title": "The Wit that Won Hearts",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Characters",
+      "Vocabulary",
+      "Values"
      ],
-     "summary": "Prose — Unit 1.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Prose — Tenali Rama, the witty poet of Krishnadeva Raya's court, uses a clever 'paddy seeds' trick to make the king realise that yawning is natural, ending his quarrel with Queen Thirumalambal.",
+     "keyPoints": [
+      "Setting :: Vijayanagara Empire under Krishnadeva Raya (1509–29 CE)",
+      "Ashtadiggajas :: eight celebrated poets of the king's court",
+      "Problem :: the king stopped speaking to the queen because she yawned during his poem",
+      "Tenali Rama's trick :: 'the real issue is the person who sows the seeds — what if he yawns?'",
+      "Message :: wit and patience can resolve quarrels; pride blinds us"
+     ]
     },
     {
      "id": "eng-r02",
@@ -1089,11 +1209,20 @@
      "section": "Unit 1: Wit and Wisdom",
      "title": "A Concrete Example (poem)",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Poetic devices",
+      "Humour",
+      "Theme"
      ],
-     "summary": "Poem — Unit 1.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Poem by Reginald Arkell — the speaker's neighbour Mrs. Jones has a garden full of stones with tiny plants between them; the twist is that the speaker stands on the 'lovely' flower while asking where it is.",
+     "keyPoints": [
+      "Poet :: Reginald Arkell",
+      "Mrs. Jones's garden :: crazy path, lily pond, rockery, sundial — 'full of stones'",
+      "Humour :: the plants are so tiny she must 'plant them with a pin'",
+      "Twist :: 'You're standing on it'",
+      "Title pun :: 'concrete' = cement/stone and also 'real, specific'",
+      "Tone :: humorous, light-hearted, gently mocking"
+     ]
     },
     {
      "id": "eng-r03",
@@ -1102,11 +1231,21 @@
      "section": "Unit 1: Wit and Wisdom",
      "title": "Wisdom Paves the Way (play)",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Characters",
+      "Observation and deduction",
+      "Vocabulary",
+      "Theme"
      ],
-     "summary": "Play — Unit 1.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Play — four unemployed young men walking to Ujjain study a camel's tracks. A merchant accuses them of theft because they describe his lost camel exactly; in the King's court each explains his reasoning, and the King makes them his advisers.",
+     "keyPoints": [
+      "Characters :: Ram Datt, Shiv Datt, Har Datt, Dev Datt, the Merchant, the King of Ujjain",
+      "Lame :: only three feet left clear prints (Ram Datt)",
+      "Blind in right eye :: ate leaves only on the left of the road (Shiv Datt)",
+      "Short tail :: drops of blood from mosquito bites it could not swat (Har Datt)",
+      "Stomach pain :: forefeet prints deep, hind prints faint (Dev Datt)",
+      "Theme :: wisdom = using knowledge with good judgement; observation and deduction"
+     ]
     },
     {
      "id": "eng-r04",
@@ -1173,70 +1312,139 @@
      "book": "poorvi",
      "no": 7,
      "section": "Unit 3: Mystery and Magic",
-     "verify": true,
      "title": "The Case of the Fifth Word",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Characters",
+      "Fact and opinion",
+      "Vocabulary"
      ],
-     "summary": "Story — Unit 3.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Detective story by Donald J. Sobol (adapted) — boy detective Encyclopedia Brown cracks a dying robber's four-word code (Nom Utes Sweden Hurts) to find where stolen jewellery is hidden: under the 'fifth word'.",
+     "keyPoints": [
+      "Author :: Donald J. Sobol (adapted)",
+      "Encyclopedia Brown :: Leroy, an eighth grader in Idaville; his father is Chief of Police",
+      "Case :: Diamond Mart robbery five years earlier; suspects Tim Nolan and Daniel Davenport",
+      "Clue :: a calendar sheet clipped to Nolan's will: 'Nom Utes Sweden Hurts'",
+      "Code :: weekdays without 'day' rearranged — Monday, Tuesday, Wednesday, Thursday",
+      "Fifth word :: Fir (Friday) — jewellery in the jug of the young fir tree"
+     ]
     },
     {
      "id": "eng-r08",
      "book": "poorvi",
      "no": 8,
      "section": "Unit 3: Mystery and Magic",
-     "verify": true,
      "title": "The Magic Brush of Dreams (poem)",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Poetic devices",
+      "Symbolism",
+      "Tone",
+      "Theme"
      ],
-     "summary": "Poem — Unit 3.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Narrative poem adapted from a folk tale — Gopi's magic brush makes her paintings real. She paints only for the needy, refuses the greedy Zamindar, escapes prison by painting a road and a horse, stops his men with a river and scares him away.",
+     "keyPoints": [
+      "Form :: narrative poem / ballad, adapted from a folk tale",
+      "Rhyme scheme :: mostly ABCB",
+      "Gopi's promise :: use the brush only to help the needy",
+      "Paints for villagers :: khichdi, muffler, plough, shawl, fan",
+      "Escape :: a winding road and a horse; then a river and the threat of a beast",
+      "Symbols :: brush = power of art and imagination; fortress = greed; river/beast = protection",
+      "Tone :: playful → tense → triumphant"
+     ]
     },
     {
      "id": "eng-r09",
      "book": "poorvi",
      "no": 9,
-     "section": "Unit 3",
-     "verify": true,
+     "section": "Unit 3: Mystery and Magic",
      "title": "Spectacular Wonders",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Vocabulary",
+      "Geography of India"
      ],
-     "summary": "Non-fiction.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Informative text on seven natural wonders of India — the Valley of Flowers, Meghalaya's living root bridges, Lonar Crater Lake, the Magnetic Hill near Leh, Kumbalangi's glowing waters, the Sundarbans, and Chandipur's 'disappearing' sea.",
+     "keyPoints": [
+      "Valley of Flowers :: Chamoli, Uttarakhand; ~600 flower species; UNESCO site; blooms May–October",
+      "Living root bridges :: Meghalaya; intertwined roots; longest about 175 feet",
+      "Lonar Crater Lake :: Buldhana, Maharashtra; meteorite crater in basalt; saline lake",
+      "Magnetic Hill :: ~30 km from Leh; optical illusion — vehicles seem to roll uphill",
+      "Glowing waters :: Kumbalangi near Kochi, Kerala; bioluminescence from micro-planktons",
+      "Sundarbans :: West Bengal mangrove forest in the Ganga–Brahmaputra–Meghna delta; named after sundari trees",
+      "Chandipur beach :: Balasore, Odisha; sea retreats 2–5 km at ebb tide"
+     ]
+    },
+    {
+     "id": "eng-r12",
+     "book": "poorvi",
+     "no": 10,
+     "section": "Unit 4: Environment",
+     "title": "The Cherry Tree",
+     "topics": [
+      "Comprehension",
+      "Characters",
+      "Nature",
+      "Vocabulary",
+      "Theme"
+     ],
+     "summary": "Story by Ruskin Bond — six-year-old Rakesh plants a cherry seed in his grandfather's garden in Mussoorie. The tree survives a goat, a grass-cutter's scythe and snow, blossoms and bears fruit, and Rakesh wonders if this is 'what it feels to be God'.",
+     "keyPoints": [
+      "Author :: Ruskin Bond",
+      "Setting :: Rakesh's grandfather's cottage on the outskirts of Mussoorie",
+      "Grandfather's advice :: 'Nothing is lucky if you put it away… put it to some use. Plant it.'",
+      "Setbacks :: a goat ate the leaves; a woman's scythe cut it in two; winter snow",
+      "Visitors :: praying mantis (first), hairy caterpillar, bees, bulbuls, scarlet minivets",
+      "Theme :: patience, resilience of nature, joy of growing something yourself",
+      "Ending :: 'We planted it ourselves… that's why it's special.'"
+     ]
     },
     {
      "id": "eng-r10",
      "book": "poorvi",
-     "no": 10,
-     "section": "Unit 4",
-     "verify": true,
+     "no": 11,
+     "section": "Unit 4: Environment",
      "title": "Harvest Hymn (poem)",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Poetic devices",
+      "Symbolism",
+      "Theme"
      ],
-     "summary": "Poem.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Poem by Sarojini Naidu — a harvest song of thanks sung by men, women and all voices to Surya (Sun), Varuna (rain), Prithvi (Earth) and Brahma (creator), offering songs, garlands and their labour for a rich harvest.",
+     "keyPoints": [
+      "Poet :: Sarojini Naidu",
+      "Structure :: Men's voices (Surya, Varuna), Women's voices (Prithvi), All voices (Brahma)",
+      "Surya :: light, warmth, energy",
+      "Varuna :: rain and mercy that nourishes the grain",
+      "Prithvi :: Earth as mother, source of all life",
+      "Brahma :: creator — 'the Seed and the Scythe' (metaphor for beginning and end)",
+      "Devices :: alliteration ('lives and our labours'), repetition ('the gold of our fields and the gold of our fruit'), personification, metaphor",
+      "Tone :: respectful, grateful, celebratory"
+     ]
     },
     {
      "id": "eng-r11",
      "book": "poorvi",
-     "no": 11,
-     "section": "Unit 4",
-     "verify": true,
+     "no": 12,
+     "section": "Unit 4: Environment",
      "title": "Waiting for the Rain",
      "topics": [
-      "Comprehension"
+      "Comprehension",
+      "Characters",
+      "Environment",
+      "Vocabulary"
      ],
-     "summary": "Story.",
-     "keyPoints": [],
-     "questionsPending": true
+     "summary": "Story by Kamakshi Balasubramanian — hard-working farmer Velu despairs when the rains fail. An old woman under a tree tells him the earth, worked without a break for years, also needs rest; Nature is a mother who gives her children rest. As he walks home, the rain begins.",
+     "keyPoints": [
+      "Author :: Kamakshi Balasubramanian",
+      "Velu :: farmer who grew jowar and dhal season after season for six years without rest",
+      "Problem :: drought — fields cracked and barren",
+      "Velu's view :: astrologers can't bring rain; the weather office was 'at a loss' too",
+      "Old woman's message :: the land needs rest; Nature is a mother to all",
+      "Ending :: a cool breeze, a drop, gathering clouds — Velu runs home laughing",
+      "Theme :: respecting nature; sustainable farming (letting land lie fallow)"
+     ]
     },
     {
      "id": "eng-r13",
@@ -1266,14 +1474,21 @@
      "title": "Magnifying Glass (poem)",
      "topics": [
       "Comprehension",
-      "Theme"
+      "Poetic devices",
+      "Imagery",
+      "Theme",
+      "Vocabulary"
      ],
-     "summary": "A poem about how a simple magnifying glass reveals the wonders of tiny, everyday things that we normally miss.",
+     "summary": "Poem by Walter de la Mare — through a round magnifying glass the speaker sees wonders in tiny things: shells in a scrap of chalk, a forest in an inch of moss, a drop of water like a hive of bees, a spider spinning silk; with such lenses even the moon would seem within reach.",
      "keyPoints": [
-      "Theme :: curiosity reveals wonder in small things",
-      "Magnifying glass :: a convex lens that makes things look bigger"
-     ],
-     "questionsPending": true
+      "Poet :: Walter de la Mare",
+      "Form :: quatrains (four-line stanzas), rhyme scheme ABCB",
+      "Images :: myriad shells in chalk; a forest in an inch of moss; a drop of water like a hive of bees",
+      "Spider :: 'deft', spinning web-silk from his spinnerets, with 'tigerish claws'",
+      "'Magic talk' :: personification of the glass",
+      "Ending :: lenses eyeing the moon — you could walk there 'in an afternoon'",
+      "Theme :: wonder and curiosity; the power of close observation"
+     ]
     },
     {
      "id": "eng-r15",
@@ -1621,15 +1836,22 @@
      "no": 7,
      "title": "मत बाँधो",
      "section": "कविता",
-     "verify": true,
      "topics": [
-      "भावार्थ"
+      "कविता की समझ",
+      "भाव और संदेश",
+      "कवयित्री परिचय",
+      "शब्दार्थ"
      ],
-     "summary": "कविता — स्वतंत्रता और खुलेपन का भाव।",
+     "summary": "महादेवी वर्मा की कविता — सपनों के पंख न काटो, उनकी गति मत बाँधो। सौरभ, बीज, अग्नि और धुएँ से अलग, सपने आकाश तक उड़ते (आरोहण) भी हैं और धरती पर लौटकर (अवरोहण) साकार भी होते हैं; स्वतंत्र सपने धरती को स्वर्ग बनाने का शिल्प सिखाते हैं।",
      "keyPoints": [
-      "मूल भाव :: बंधनों से मुक्ति और स्वतंत्र विकास"
-     ],
-     "questionsPending": true
+      "कवयित्री :: महादेवी वर्मा (1907–1987), फर्रुखाबाद, उत्तर प्रदेश; ज्ञानपीठ पुरस्कार",
+      "मुख्य भाव :: सपनों की स्वतंत्रता बनी रहनी चाहिए",
+      "सौरभ :: आकाश में उड़कर लौटता नहीं; बीज धूल में गिरकर उड़ नहीं पाता",
+      "सपनों में दोनों गति :: आरोहण (ऊपर उठना) और अवरोहण (लौटकर साकार होना)",
+      "पंख काटना :: सपनों/कल्पना को रोकना",
+      "स्वर्ग बनाने का शिल्प :: स्वतंत्र, रचनात्मक विचार समाज को सुंदर बनाते हैं",
+      "काव्य-संग्रह :: नीहार, रश्मि, नीरजा, सांध्य गीत, दीपशिखा"
+     ]
     },
     {
      "id": "hin-08",
