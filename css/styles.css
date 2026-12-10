@@ -194,3 +194,10 @@ html.locked .topbar, html.locked .nav { display: none; }
 .logout:hover { background: var(--soft, rgba(0,0,0,.05)); }
 .logout .who { font-weight: 400; color: var(--muted); margin-right: .25rem; }
 @media (max-width: 420px) { .logout .who { display: none; } }
+
+/* Translation helper */
+.trpick { margin-left: auto; font-size: .85rem; display: inline-flex; gap: .35rem; align-items: center; color: var(--muted, #666); }
+.trpick select { font: inherit; padding: .15rem .3rem; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+.tr { display: block; font-size: .88em; font-style: normal; color: #2563a8; margin-top: .15rem; }
+.tr-b { margin-top: .3rem; }
+@media (prefers-color-scheme: dark) { .tr { color: #8ab8ff; } }

@@ -47,6 +47,12 @@ function expand(raw, subject, chapterId, i) {
 }
 
 const problems = [], questions = [], counts = {};
+// Optional translations: data/translations/<subject>.<lang>.json, keyed by chapter, parallel to the question list.
+const trDir = path.join(ROOT, "data/translations"), translations = {};
+if (fs.existsSync(trDir)) for (const f of fs.readdirSync(trDir).filter((f) => f.endsWith(".json"))) {
+  const [subj, lang] = f.replace(/\.json$/, "").split(".");
+  (translations[subj] ||= {})[lang] = JSON.parse(fs.readFileSync(path.join(trDir, f), "utf8"));
+}
 const qdir = path.join(ROOT, "data/questions");
 for (const file of fs.readdirSync(qdir).filter((f) => f.endsWith(".json"))) {
   const bank = JSON.parse(fs.readFileSync(path.join(qdir, file), "utf8"));
@@ -59,7 +65,11 @@ for (const file of fs.readdirSync(qdir).filter((f) => f.endsWith(".json"))) {
       if (!TYPE_MARKS[raw.t]) problems.push(`${chId}#${i + 1}: unknown type ${raw.t}`);
       if (raw.tp && !topics.includes(raw.tp)) problems.push(`${chId}#${i + 1}: topic "${raw.tp}" not in syllabus`);
       if (["mcq", "ar"].includes(raw.t) && typeof raw.a !== "number") problems.push(`${chId}#${i + 1}: answer must be an option index`);
-      questions.push(expand(raw, bank.subject, chId, i));
+      const q = expand(raw, bank.subject, chId, i);
+      const tr = {};
+      for (const [lang, byCh] of Object.entries(translations[bank.subject] || {})) if (byCh[chId] && byCh[chId][i] && !raw.gen) tr[lang] = byCh[chId][i];
+      if (Object.keys(tr).length) q.tr = tr;
+      questions.push(q);
     });
     counts[chId] = all.length;
   }
