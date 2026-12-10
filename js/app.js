@@ -68,7 +68,7 @@
     const runLeft = run ? run.durationSec - (Date.now() - run.start) / 1000 : 0;
     const resume = run ? `<div class="card resume"><div><b>⏸ Test in progress</b><div class="small muted"><span${L(run.title)}>${esc(run.title)}</span> · ${run.taken != null ? "written answers to check" : runLeft > 0 ? fmtTime(runLeft) + " left" : "time is up"}</div></div><a class="btn" href="${run.taken != null ? "#/selfcheck" : "#/test"}">Continue test</a></div>` : "";
     main.innerHTML = `<div class="page">${resume}
-      <div class="hero"><div><h1>${name ? `Hi ${esc(name)}! 👋` : "Hi there! 👋"}</h1><p class="muted">Class 8 · CBSE · NCERT ${esc(E.SYL.version)}</p>
+      <div class="hero"><div><h1>${name ? `Hi ${esc(name)}! 👋` : "Hi there! 👋"}</h1><p class="muted">Class ${esc(E.SYL.class)} · CBSE · NCERT ${esc(E.SYL.version)}</p>
       <div class="stats"><span class="stat">🔥 <b>${st.current}</b> day streak</span><span class="stat">🏆 best ${st.best}</span>${nextExam ? `<span class="stat">📅 ${esc(subjName(nextExam.subject))} exam in <b>${Math.round((parseDay(nextExam.date) - parseDay(dayKey())) / 864e5)}</b> days</span>` : ""}</div></div>
       <div class="goal">${ring(pct(st.today, goal), `${st.today}/${goal}`)}<div class="small muted">Daily goal</div></div></div>
       <div class="quick"><a class="btn" href="#/tests">📝 Take a test</a><a class="btn alt" href="#/mistakes">📒 Mistakes (${mistakes})</a><a class="btn alt" href="#/planner">🗓️ Planner</a><a class="btn alt" href="#/revise">🃏 Revise</a></div>
@@ -158,8 +158,8 @@
         <div class="card"><h3>📘 Chapter test</h3><p class="muted small">10–20 questions from one chapter, timed (about 1.5 min per mark).</p>
           <select id="tch">${E.subjectById[sid].chapters.filter((c) => E.chapterQs(c.id).length).map((c) => `<option value="${c.id}"${L(c.title)}>${c.no}. ${esc(c.title)}</option>`).join("")}</select>
           <label class="inline">Questions <input type="number" id="tn" min="10" max="20" value="15"></label><button class="btn" id="go-ch">Start</button></div>
-        <div class="card"><h3>📗 Periodic / Unit test</h3><p class="muted small">40 marks · 90 min · CBSE-style sections A–E from the chapters you choose.</p><button class="btn" id="go-pt">Choose chapters</button></div>
-        <div class="card"><h3>📕 Full mock exam</h3><p class="muted small">80 marks · 3 hours · Sections A–E (objective, 2-, 3-, 5-mark and case-based) across the whole syllabus.</p><button class="btn" id="go-mock">Start mock</button></div>
+        <div class="card"><h3>📗 Periodic / Unit test</h3><p class="muted small">${E.SYL.examPatterns.periodic.totalMarks} marks · ${E.SYL.examPatterns.periodic.durationMin} min · ${esc(E.SYL.examPatterns.periodic.blurb || "CBSE-style sections A–E")} from the chapters you choose.</p><button class="btn" id="go-pt">Choose chapters</button></div>
+        <div class="card"><h3>📕 Full mock exam</h3><p class="muted small">${E.SYL.examPatterns.mock.totalMarks} marks · ${E.SYL.examPatterns.mock.durationMin >= 60 && E.SYL.examPatterns.mock.durationMin % 60 === 0 ? E.SYL.examPatterns.mock.durationMin / 60 + (E.SYL.examPatterns.mock.durationMin === 60 ? " hour" : " hours") : E.SYL.examPatterns.mock.durationMin + " min"} · ${esc(E.SYL.examPatterns.mock.blurb || "Sections A–E (objective, 2-, 3-, 5-mark and case-based)")} across the whole syllabus.</p><button class="btn" id="go-mock">Start mock</button></div>
         <div class="card"><h3>🧪 Custom test</h3><p class="muted small">Pick chapters, question types, difficulty and duration.</p><button class="btn" id="go-cu">Build test</button></div>
       </div>
       <h2>Past tests</h2>${pastTests(sid)}`, "#/");
@@ -403,13 +403,16 @@
     const weak = E.weakTopics(S().attempts, 8); const st = E.streak();
     const subjRows = E.enabledSubjects().map((s) => { const a = smT[s.id] ? pct(smT[s.id].sc, smT[s.id].mx) : null, b = smL[s.id] ? pct(smL[s.id].sc, smL[s.id].mx) : null; const x = E.subjectStats(s.id);
       return `<tr><td>${s.icon} ${esc(s.name)}</td><td>${smT[s.id]?.n || 0}</td><td style="color:${accColor(a)}">${a ?? "—"}${a != null ? "%" : ""}</td><td>${b ?? "—"}${b != null ? "%" : ""}${a != null && b != null ? (a >= b ? " ▲" : " ▼") : ""}</td><td>${x.completion}%</td></tr>`; }).join("");
-    page("👪 Parent view — weekly summary", `<p class="muted">${fmtDate(new Date(now - wk + 864e5))} – ${fmtDate(new Date())}${S().settings.name ? ` · ${esc(S().settings.name)}` : ""}</p>
+    const cls = String(E.SYL.class);
+    const classCard = window.setClass ? `<div class="card row class-pick"><div><b>Class</b> <span class="muted small">— choose which class this account practises. Each class keeps its own progress.</span></div><select id="pclass">${[["8", "Class 8"], ["3", "Class 3"]].map(([v, n]) => `<option value="${v}" ${cls === v ? "selected" : ""}>${n}</option>`).join("")}</select></div>` : "";
+    page("👪 Parent view — weekly summary", `${classCard}<p class="muted">${fmtDate(new Date(now - wk + 864e5))} – ${fmtDate(new Date())}${S().settings.name ? ` · ${esc(S().settings.name)}` : ""} · Class ${esc(cls)}</p>
       <div class="kpis"><div class="kpi"><b>${days}/7</b><span>days active</span></div><div class="kpi"><b>${thisW.length}</b><span>questions</span></div><div class="kpi"><b>${acc(thisW) ?? "—"}${acc(thisW) != null ? "%" : ""}</b><span>accuracy (last week ${acc(lastW) ?? "—"}${acc(lastW) != null ? "%" : ""})</span></div><div class="kpi"><b>${testsW.length}</b><span>tests taken</span></div><div class="kpi"><b>${st.current}</b><span>day streak</span></div><div class="kpi"><b>${Object.keys(S().mistakes).length}</b><span>open mistakes</span></div></div>
       <div class="card"><h3>Subjects</h3><table class="tbl"><tr><th>Subject</th><th>Questions</th><th>Accuracy</th><th>Previous week</th><th>Syllabus done</th></tr>${subjRows}</table></div>
       <div class="card"><h3>Tests this week</h3>${testsW.length ? testsW.map((t) => `<div class="li"><span${L(t.title)}>${esc(t.title)}<br><span class="muted small">${new Date(t.ts).toLocaleDateString("en-IN")} · ${fmtTime(t.taken)}</span></span><b>${t.score}/${t.max} (${pct(t.score, t.max)}%)</b></div>`).join("") : '<p class="muted">No tests this week.</p>'}</div>
       <div class="card"><h3>Weak areas to support</h3>${weak.length ? `<ul>${weak.map((w) => `<li${L(w.tp)}><b>${esc(w.tp)}</b> — ${esc(chTitle(w.ch))} (${esc(subjName(E.chapterById[w.ch].subject))}): ${w.acc}%</li>`).join("")}</ul>` : '<p class="muted">No weak topics identified yet.</p>'}</div>
       <div class="card"><h3>Upcoming exams</h3>${S().exams.filter((e) => e.date >= dayKey()).map((e) => `<div>${esc(e.type)} — ${esc(subjName(e.subject))}: ${fmtDate(parseDay(e.date))}</div>`).join("") || '<p class="muted">None added. Add them in the planner.</p>'}</div>
       <div class="btnrow"><button class="btn" onclick="window.print()">🖨️ Print / save as PDF</button></div>`, "#/");
+    const pc = $("#pclass"); if (pc) pc.addEventListener("change", async () => { if (await ask(`Switch this account to Class ${pc.value}? The app will reload with the Class ${pc.value} subjects. Progress for each class is kept separately.`)) window.setClass(pc.value); else pc.value = cls; });
   }
 
   /* ================= SETTINGS ================= */
@@ -430,7 +433,7 @@
       $$("[data-lang]").forEach((c) => (st.languages[c.dataset.lang] = c.checked)); E.save(); applyTheme(); toast("Saved ✔");
     });
     $("#sexp").addEventListener("click", () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(S())], { type: "application/json" })); a.download = `cbse8-progress-${dayKey()}.json`; a.click(); });
-    $("#simp").addEventListener("change", async (e) => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.attempts) throw 0; localStorage.setItem(window.CBSE_USER ? "cbse8-prep-v1:" + window.CBSE_USER : "cbse8-prep-v1", JSON.stringify(d)); location.reload(); } catch (err) { toast("That file is not a valid backup."); } });
+    $("#simp").addEventListener("change", async (e) => { try { const d = JSON.parse(await e.target.files[0].text()); if (!d.attempts) throw 0; localStorage.setItem(E.KEY, JSON.stringify(d)); location.reload(); } catch (err) { toast("That file is not a valid backup."); } });
     $("#slock")?.addEventListener("click", () => window.lockApp());
     $("#sreset").addEventListener("click", async () => { if (await ask("Delete ALL progress, tests and settings on this device? This cannot be undone.")) { E.reset(); nav("#/"); } });
   }
@@ -448,6 +451,7 @@
   }
 
   /* ---------- router ---------- */
+  { const br = document.querySelector(".brand span"); if (br) br.textContent = `Class ${E.SYL.class} Prep`; document.title = `Class ${E.SYL.class} Test Prep — CBSE`; }
   function route() {
     const h = CUR || "/"; const [path, qs] = h.split("?"); const params = new URLSearchParams(qs || ""); const parts = path.split("/").filter(Boolean);
     if (T && parts[0] !== "test" && parts[0] !== "selfcheck") { /* left a running test */ }

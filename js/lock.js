@@ -15,10 +15,10 @@
     {"id":"gella","salt":"f5fdece55aacc8c64aec6c98","hash":"4075ccb41a556aca2a0515113b72ff5401255a8425ed73a278669e16d45a2aea"}
   ];
   // ----------------------------------
-  var APP_VERSION = "10"; // bump on every release so browsers fetch fresh files
+  var APP_VERSION = "11"; // bump on every release so browsers fetch fresh files
   var ROUNDS = 20000;
   var KEY = "cbse8-session";
-  var APP_SCRIPTS = ["data/bundle.js", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];
+  var APP_SCRIPTS = ["BUNDLE", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];
 
   // Compact SHA-256 (pure JS, so it also works on file:// and old phones).
   function sha256(bytes) {
@@ -69,10 +69,14 @@
 
   function loadApp() {
     var i = 0;
+    // Which class this user is preparing for (set from the Parent view). Default: Class 8.
+    window.CBSE_CLASS = get("cbse-class:" + (window.CBSE_USER || "")) === "3" ? "3" : "8";
+    window.setClass = function (c) { set("cbse-class:" + (window.CBSE_USER || ""), String(c)); location.reload(); };
     (function next() {
       if (i >= APP_SCRIPTS.length) return;
       var s = document.createElement("script");
-      s.src = APP_SCRIPTS[i++] + "?v=" + APP_VERSION; s.onload = next;
+      var src = APP_SCRIPTS[i++]; if (src === "BUNDLE") src = window.CBSE_CLASS === "3" ? "data/bundle-c3.js" : "data/bundle.js";
+      s.src = src + "?v=" + APP_VERSION; s.onload = next;
       s.onerror = function () { document.getElementById("main").innerHTML = '<div class="card"><p>Could not load the app. Check your connection and reload.</p></div>'; };
       document.body.appendChild(s);
     })();
@@ -92,7 +96,7 @@
   var box = document.createElement("div");
   box.className = "lock-screen";
   box.innerHTML = '<form class="lock-box" autocomplete="off">' +
-    '<div class="lock-icon">🔒</div><h1>Class 8 Prep</h1><p class="muted">Sign in to continue.</p>' +
+    '<div class="lock-icon">🔒</div><h1>Test Prep</h1><p class="muted">Sign in to continue.</p>' +
     '<input type="text" id="lock-id" placeholder="User ID" aria-label="User ID" autocapitalize="none" autocorrect="off" spellcheck="false">' +
     '<input type="password" id="lock-pass" placeholder="Password" aria-label="Password">' +
     '<label class="lock-remember"><input type="checkbox" id="lock-remember" checked> Remember on this device</label>' +

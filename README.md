@@ -1,6 +1,8 @@
-# Class 8 Test Prep (CBSE · NCERT 2026-27)
+# Class 8 & Class 3 Test Prep (CBSE · NCERT 2026-27)
 
 An offline-first web app for a CBSE Class 8 student: chapter-wise practice, timed tests (chapter, periodic, 80-mark mock, custom), self-marking of written answers, analytics, revision tools, a study planner, gamification and a parent view. Plain HTML/JS, no build tools or frameworks needed.
+
+It also holds a **Class 3** question bank. Each signed-in account picks its class in **👪 Parent view → Class**; the app reloads with that class's subjects, and each class keeps its own progress (`cbse8-prep-v1:<user>` / `cbse3-prep-v1:<user>`). Class 8 data lives in `data/` (built into `data/bundle.js`); Class 3 data lives in `data/c3/` (built into `data/bundle-c3.js`). `node tools/build-data.js` builds both.
 
 ## Run it
 
@@ -122,6 +124,7 @@ This is a simple lock for a static site: it keeps casual visitors out, but the c
 - **Social Science Part 2:** all 8 chapters. Chapters 2–5 (India's Long Road to Independence; A Journey Through Indian Architecture; The Role of the Judiciary in Our Society; Citizenship: Rights and Duties) were written from the official NCERT PDFs (First Edition, June 2026).
 - **School alignment:** chapter lists match the Class 8 syllabus page of Orchids The International School (Maths 14, Science 13, English *Poorvi* 15, Hindi *Malhar* 10, SST Parts 1 & 2).
 - **Marathi:** follows Balbharati *Marathi Sulabhbharati, Class 8 (second language)*, 2018 edition (2022 reprint), as used in CBSE schools in Maharashtra: 13 lessons plus grammar (वाक्यप्रकार, शब्दांच्या जाती, विरामचिन्हे, शब्दसंपत्ती) and उपयोजित लेखन, 273 questions written from the textbook.
+- **Class 3:** NCERT Grade 3 books as listed by the school — Maths *Maths Mela* (14 chapters), English *Santoor* (12), EVS *Our Wondrous World* (12) and Hindi *Veena* (18): 711 questions written from the textbooks, with a 40-mark term-exam mock and a 20-mark unit test.
 - **Poorvi and Malhar:** every reader chapter now has questions, written from the official NCERT 2026-27 reprint PDFs, including *The Cherry Tree*, *Magnifying Glass* and *मत बाँधो*.
 - **Not yet seeded (`questionsPending`):** Sanskrit chapters 7, 9 and 12. The content of these lessons couldn't be verified, so no questions were invented for them.
 - Every other chapter has at least 15 questions. In total there are about 1,790 questions across all types and difficulties.

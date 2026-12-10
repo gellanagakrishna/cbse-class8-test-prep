@@ -1,0 +1,1300 @@
+{
+ "version": "2026-27",
+ "board": "CBSE",
+ "class": 3,
+ "minPerChapter": 12,
+ "note": "Chapters follow the new NCERT Grade 3 textbooks (Maths Mela, Santoor, Our Wondrous World, Veena), in the order listed on Orchids International School's Class 3 syllabus page.",
+ "examPatterns": {
+  "mock": {
+   "title": "Term Exam Practice",
+   "totalMarks": 40,
+   "durationMin": 60,
+   "blurb": "Objective, match-the-following and short answers",
+   "sections": [
+    {
+     "name": "Section A",
+     "info": "Choose / fill in / true or false — 1 mark each",
+     "types": [
+      "mcq",
+      "fib",
+      "tf",
+      "num"
+     ],
+     "count": 20,
+     "marks": 1
+    },
+    {
+     "name": "Section B",
+     "info": "Match the following — 2 marks each",
+     "types": [
+      "match"
+     ],
+     "count": 5,
+     "marks": 2
+    },
+    {
+     "name": "Section C",
+     "info": "Answer in one or two sentences — 2 marks each",
+     "types": [
+      "vsa",
+      "sa",
+      "num"
+     ],
+     "count": 5,
+     "marks": 2
+    }
+   ]
+  },
+  "periodic": {
+   "title": "Unit Test",
+   "totalMarks": 20,
+   "durationMin": 30,
+   "blurb": "Objective, matching and short answers",
+   "sections": [
+    {
+     "name": "Section A",
+     "info": "Choose / fill in / true or false — 1 mark each",
+     "types": [
+      "mcq",
+      "fib",
+      "tf",
+      "num"
+     ],
+     "count": 10,
+     "marks": 1
+    },
+    {
+     "name": "Section B",
+     "info": "Match the following — 2 marks each",
+     "types": [
+      "match"
+     ],
+     "count": 2,
+     "marks": 2
+    },
+    {
+     "name": "Section C",
+     "info": "Short answers — 2 marks each",
+     "types": [
+      "vsa",
+      "sa",
+      "num"
+     ],
+     "count": 3,
+     "marks": 2
+    }
+   ]
+  }
+ },
+ "subjects": [
+  {
+   "id": "maths",
+   "name": "Mathematics",
+   "icon": "➗",
+   "color": "#4f7cff",
+   "books": [
+    {
+     "id": "mm",
+     "title": "Maths Mela"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c3m-01",
+     "book": "mm",
+     "no": 1,
+     "title": "What's in a Name?",
+     "topics": [
+      "Tally marks",
+      "Comparing names",
+      "Number names"
+     ],
+     "summary": "Keeping track of things with tally marks, counting objects, and comparing names and number names by the number of letters.",
+     "keyPoints": [
+      "Tally marks :: one mark for each thing; a group of 5 is shown as 4 lines with one line across",
+      "Matching :: strike out one mark for each thing that comes back to check nothing is lost",
+      "Longest name :: the name with the most letters",
+      "Number names :: 56 is written fifty-six"
+     ]
+    },
+    {
+     "id": "c3m-02",
+     "book": "mm",
+     "no": 2,
+     "title": "Toy Joy",
+     "topics": [
+      "Solid shapes",
+      "Faces, edges, corners"
+     ],
+     "summary": "Solid shapes around us — cube, cuboid, cone, cylinder and sphere — and their faces, edges and corners.",
+     "keyPoints": [
+      "Cube :: all faces are squares, like a dice",
+      "Cuboid :: faces are rectangles, like a matchbox; a cube is a special cuboid",
+      "Cylinder :: two flat round faces and a curved face, like a bottle or can",
+      "Cone :: one flat round face and a pointed top, like an ice-cream cone",
+      "Sphere :: round all over, like a ball",
+      "Edge and corner :: an edge is where two faces meet; a corner is where edges meet"
+     ]
+    },
+    {
+     "id": "c3m-03",
+     "book": "mm",
+     "no": 3,
+     "title": "Double Century",
+     "topics": [
+      "Story of numbers",
+      "Tens and ones",
+      "Numbers up to 200",
+      "Estimation",
+      "Snakes and ladders"
+     ],
+     "summary": "Numbers up to 200: estimating, counting in tens and ones with bundles and loose sticks, and the story of our numbers and zero.",
+     "keyPoints": [
+      "Ten symbols :: all numbers are written with 0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+      "Zero :: the symbol 0 means 'nothing' — an important Indian invention",
+      "Tens and ones :: 47 = 4 tens and 7 ones (4 bundles of ten and 7 loose sticks)",
+      "Double century :: 200 = two hundreds",
+      "Estimate :: a smart guess of how many, without counting one by one"
+     ]
+    },
+    {
+     "id": "c3m-04",
+     "book": "mm",
+     "no": 4,
+     "title": "Vacation with My Nani Maa",
+     "topics": [
+      "Hidden number",
+      "Addition",
+      "Subtraction"
+     ],
+     "summary": "Adding and subtracting numbers (up to 99) through stories with Nani Maa — hidden-seeds trick, tens frame and number cards.",
+     "keyPoints": [
+      "Hidden number :: total − number you can see = number hidden (15 − 12 = 3)",
+      "Tens frame :: fill 10 first, then count the rest: 6 + 8 = 10 + 4 = 14",
+      "Adding :: putting together; subtracting :: taking away or finding the difference",
+      "Check subtraction :: add back — 18 − 9 = 9 because 9 + 9 = 18"
+     ]
+    },
+    {
+     "id": "c3m-05",
+     "book": "mm",
+     "no": 5,
+     "title": "Fun with Shapes",
+     "topics": [
+      "Flat shapes",
+      "Faces of solids",
+      "Straight and curved lines"
+     ],
+     "summary": "Flat shapes: square, rectangle, triangle and circle in rangoli designs, envelopes and the faces of boxes; straight and curved lines.",
+     "keyPoints": [
+      "Square :: 4 equal sides and 4 corners",
+      "Rectangle :: 4 sides, opposite sides equal — faces of a matchbox are rectangles",
+      "Triangle :: 3 sides and 3 corners",
+      "Circle :: made with a curved line, has no corners",
+      "Faces of a cuboid :: tracing them gives rectangles (sometimes squares)"
+     ]
+    },
+    {
+     "id": "c3m-06",
+     "book": "mm",
+     "no": 6,
+     "title": "House of Hundreds – I",
+     "topics": [
+      "Counting in hundreds and tens",
+      "How many more",
+      "Comparing numbers",
+      "Estimation"
+     ],
+     "summary": "Counting beyond 200 up to 300 and more — counting in tens and hundreds, comparing and finding how many more to reach a number.",
+     "keyPoints": [
+      "Counting in tens :: 200, 210, 220 … 290, 300",
+      "200 and 50 more :: 250",
+      "Just after 299 :: 300",
+      "How many more :: from 280 to 300 is 20 more"
+     ]
+    },
+    {
+     "id": "c3m-07",
+     "book": "mm",
+     "no": 7,
+     "title": "Raksha Bandhan",
+     "topics": [
+      "Equal groups",
+      "Repeated addition",
+      "Multiplication facts"
+     ],
+     "summary": "Multiplication as repeated addition and equal groups, through making rakhis and preparing for Raksha Bandhan.",
+     "keyPoints": [
+      "Equal groups :: 5 rakhis with 2 threads each = 2 + 2 + 2 + 2 + 2 = 10",
+      "Times :: '5 times 2' is written 5 × 2 = 10",
+      "Repeated addition :: 4 × 3 = 3 + 3 + 3 + 3 = 12",
+      "Order :: 3 × 4 = 4 × 3"
+     ]
+    },
+    {
+     "id": "c3m-08",
+     "book": "mm",
+     "no": 8,
+     "title": "Fair Share",
+     "topics": [
+      "Halves",
+      "Quarters",
+      "Equal sharing",
+      "Half of a group"
+     ],
+     "summary": "Sharing equally (fair share): halves and quarters of a whole, and sharing a group of things equally.",
+     "keyPoints": [
+      "Half :: when one whole is shared equally between 2, each part is one-half (½)",
+      "Two halves :: make one whole",
+      "Quarter :: one whole shared equally among 4 — each part is one-fourth (¼)",
+      "Fair share :: all parts must be equal",
+      "Half of a group :: half of 10 sweets is 5"
+     ]
+    },
+    {
+     "id": "c3m-09",
+     "book": "mm",
+     "no": 9,
+     "title": "House of Hundreds – II",
+     "topics": [
+      "Number names",
+      "Place value",
+      "Numbers up to 999",
+      "Comparing numbers"
+     ],
+     "summary": "Numbers up to 999: hundreds, tens and ones, number names, place value and comparing 3-digit numbers (Birbal and the 963 crows).",
+     "keyPoints": [
+      "Place value :: in 963, 9 is in the hundreds place (900), 6 in tens (60), 3 in ones (3)",
+      "Number name :: 963 is nine hundred sixty-three",
+      "Comparing :: first compare hundreds, then tens, then ones",
+      "Biggest 3-digit number :: 999; smallest :: 100"
+     ]
+    },
+    {
+     "id": "c3m-10",
+     "book": "mm",
+     "no": 10,
+     "title": "Fun at Class Party!",
+     "topics": [
+      "Non-standard units",
+      "Standard units",
+      "Measuring with a scale",
+      "Comparing lengths"
+     ],
+     "summary": "Measuring length: hand spans, footsteps and strings, comparing lengths and heights, and why we need a standard unit like the metre and centimetre.",
+     "keyPoints": [
+      "Non-standard units :: hand span, foot, arm length, string — different people get different answers",
+      "Standard units :: centimetre (cm) for small lengths, metre (m) for long lengths",
+      "1 metre :: = 100 centimetres",
+      "Use a scale :: start measuring from 0"
+     ]
+    },
+    {
+     "id": "c3m-11",
+     "book": "mm",
+     "no": 11,
+     "title": "Filling and Lifting",
+     "topics": [
+      "Capacity",
+      "Weight"
+     ],
+     "summary": "Capacity (how much a container holds) and weight (how heavy something is): comparing, measuring with cups and glasses, litres, kilograms and grams.",
+     "keyPoints": [
+      "Capacity :: how much liquid a container can hold, measured in litres (L) and millilitres (mL)",
+      "Compare capacity :: pour into same-sized glasses and compare",
+      "Weight :: how heavy, measured in kilograms (kg) and grams (g)",
+      "1 kilogram :: = 1000 grams",
+      "Balance :: the heavier side goes down"
+     ]
+    },
+    {
+     "id": "c3m-12",
+     "book": "mm",
+     "no": 12,
+     "title": "Give and Take",
+     "topics": [
+      "Addition with regrouping",
+      "Subtraction with regrouping",
+      "Addition",
+      "Subtraction",
+      "Word problems"
+     ],
+     "summary": "Adding and subtracting 3-digit numbers with regrouping, using Kishan's plant nursery: box diagrams, hundreds-tens-ones and the number line.",
+     "keyPoints": [
+      "Add ones, then tens, then hundreds :: 364 + 52 = 416",
+      "Regroup when adding :: 10 tens = 1 hundred; 10 ones = 1 ten",
+      "Regroup when subtracting :: change 1 ten into 10 ones (230 − 75 = 155)",
+      "Check :: answer + number taken away = starting number"
+     ]
+    },
+    {
+     "id": "c3m-13",
+     "book": "mm",
+     "no": 13,
+     "title": "Time Goes On",
+     "topics": [
+      "Days and weeks",
+      "Months",
+      "Reading a calendar"
+     ],
+     "summary": "Time and the calendar: days of the week, 12 months, days in each month and in a year, reading dates and finding days after a date.",
+     "keyPoints": [
+      "Week :: 7 days — Monday to Sunday",
+      "Year :: 12 months, 365 days (366 in a leap year), about 52 weeks",
+      "Days in months :: 30 or 31 days; February has 28 (29 in a leap year)",
+      "Counting dates :: 3 days after July 22 is July 25",
+      "Same every year :: names of months, days in a week; changing :: the day a date falls on"
+     ]
+    },
+    {
+     "id": "c3m-14",
+     "book": "mm",
+     "no": 14,
+     "title": "The Surajkund Fair",
+     "topics": [
+      "Symmetry",
+      "Patterns",
+      "Fair"
+     ],
+     "summary": "Symmetry and patterns at the Surajkund fair: symmetrical malas, kolams/rangolis, folding to check symmetry, and repeating patterns.",
+     "keyPoints": [
+      "Symmetrical :: both halves are exactly the same",
+      "Line of symmetry :: fold along it and the two halves cover each other",
+      "Check by folding :: trace the design and fold it in half",
+      "Pattern :: something that repeats in a fixed way (red, blue, red, blue …)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "icon": "📖",
+   "color": "#e0703a",
+   "books": [
+    {
+     "id": "santoor",
+     "title": "Santoor"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c3e-01",
+     "book": "santoor",
+     "no": 1,
+     "title": "Colours",
+     "section": "Unit 1: Fun with Friends",
+     "topics": [
+      "Poem: Colours",
+      "Picture story",
+      "Young ones",
+      "Word fun",
+      "Values"
+     ],
+     "summary": "Picture story of a hen and a duck going to the village fair, animals and their young ones, and the poem 'Colours' about two children sharing crayons.",
+     "keyPoints": [
+      "Poem 'Colours' :: two children share their crayons to make a full pack",
+      "Sharing :: when we share, everyone has more",
+      "Young ones :: hen–chick, duck–duckling, cat–kitten, dog–puppy, cow–calf",
+      "Colours in the poem :: red, yellow, blue, green, purple, black"
+     ]
+    },
+    {
+     "id": "c3e-02",
+     "book": "santoor",
+     "no": 2,
+     "title": "Badal and Moti",
+     "section": "Unit 1: Fun with Friends",
+     "topics": [
+      "Story",
+      "Words",
+      "Values"
+     ],
+     "summary": "Badal brings home a shivering puppy, Moti, who becomes his best friend and later saves him when he falls into a deep pit on a rainy day.",
+     "keyPoints": [
+      "Badal :: a boy who lived with his mother in a village",
+      "Moti :: the puppy Badal found shivering in the cold",
+      "Promise :: Moti could stay only if Badal took care of him",
+      "Rescue :: Moti followed Badal's scent, barked near the pit and neighbours pulled Badal out with a rope",
+      "Lesson :: kindness to animals is returned with love and loyalty"
+     ]
+    },
+    {
+     "id": "c3e-03",
+     "book": "santoor",
+     "no": 3,
+     "title": "Best Friends",
+     "section": "Unit 1: Fun with Friends",
+     "topics": [
+      "Story",
+      "Shapes",
+      "Values"
+     ],
+     "summary": "Four shape friends — Circle, Square, Triangle and Rectangle — quarrel about who is the best until a wise Star tells them that together they can create wonders.",
+     "keyPoints": [
+      "Circle :: round, no sharp edges, used to draw a smiling face",
+      "Square :: four equal sides",
+      "Triangle :: three sides, used to draw mountains",
+      "Rectangle :: four sides — two long and two short",
+      "Star's lesson :: stop fighting; together we can create beautiful pictures and patterns"
+     ]
+    },
+    {
+     "id": "c3e-04",
+     "book": "santoor",
+     "no": 4,
+     "title": "Out in the Garden",
+     "section": "Unit 2: Toys and Games",
+     "topics": [
+      "Poem: Out in the Garden",
+      "Rhyming words",
+      "Games",
+      "Words"
+     ],
+     "summary": "Picture of children playing traditional games, and the poem 'Out in the Garden' about playing with a ball, a kite and friends on each fine day.",
+     "keyPoints": [
+      "Ball :: bounce, throw and catch",
+      "Kite :: tug, pull and fly",
+      "With friends :: run, skip, jump, sway, slide and swing",
+      "Traditional games :: marbles, hopscotch, spinning tops, blind man's buff, kite flying"
+     ]
+    },
+    {
+     "id": "c3e-05",
+     "book": "santoor",
+     "no": 5,
+     "title": "Talking Toys",
+     "section": "Unit 2: Toys and Games",
+     "topics": [
+      "Story",
+      "Toys",
+      "Words",
+      "Values"
+     ],
+     "summary": "On a holiday the toys in a toy shop hope to be chosen by the customers — a board game, a Vande Bharat train, marbles, an aeroplane, an elephant, a spinning top and dancing dolls are bought.",
+     "keyPoints": [
+      "Shop opened :: at 9 a.m. on a holiday",
+      "Snakes and Ladders :: chosen by a girl with her father",
+      "Vande Bharat train :: the little boy asked his 'Aayi' (mother) for it",
+      "Toys from India :: Channapatna wooden toys, Kondapalli dancing dolls",
+      "Talking toys :: the toys wished to be picked and felt sad when people walked away"
+     ]
+    },
+    {
+     "id": "c3e-06",
+     "book": "santoor",
+     "no": 6,
+     "title": "Paper Boats",
+     "section": "Unit 2: Toys and Games",
+     "topics": [
+      "Story",
+      "Words",
+      "Grammar",
+      "Values"
+     ],
+     "summary": "Meena sails paper boats in a stream. A naughty boy overturns them for fun; when she stops him, he says he wants to play too, and Meena teaches him to fold paper boats.",
+     "keyPoints": [
+      "Meena :: sailed paper boats in a stream near the bamboo bridge",
+      "The boy :: overturned the boats 'because it is fun'",
+      "Turning point :: the boy said sorry and asked for help",
+      "Meena's help :: showed him how to fold and re-fold paper to make a boat",
+      "Lesson :: share and help instead of fighting"
+     ]
+    },
+    {
+     "id": "c3e-07",
+     "book": "santoor",
+     "no": 7,
+     "title": "The Big Laddoo",
+     "section": "Unit 3: Good Food",
+     "topics": [
+      "Poem: The Big Laddoo",
+      "Food",
+      "Story: Jithu and Meena",
+      "Round things",
+      "Words",
+      "Grammar"
+     ],
+     "summary": "Pictures of how food reaches us (wheat to chapatti), and the funny poem 'The Big Laddoo' — if all laddoos, children and seas were one, what a big splish-splash it would be!",
+     "keyPoints": [
+      "Poem idea :: all laddoos as one BIG laddoo, all children as one BIG child, all seas as one BIG sea",
+      "Ending :: the big child throws the big laddoo into the big sea — a BIG SPLISH-SPLASH",
+      "Food chain :: wheat grows in fields → harvested → flour → chapatti",
+      "Jithu and Meena :: Meena cannot see well but recognises the big laddoo by touch"
+     ]
+    },
+    {
+     "id": "c3e-08",
+     "book": "santoor",
+     "no": 8,
+     "title": "Thank God",
+     "section": "Unit 3: Good Food",
+     "topics": [
+      "Story",
+      "Words",
+      "Grammar",
+      "Values"
+     ],
+     "summary": "A Jataka tale: a farmer gifts grapes to the playful King. When the King throws grapes at him, the wise farmer says 'Thank God!' — glad he did not bring heavy watermelons.",
+     "keyPoints": [
+      "Farmer's best fruits :: grapes and watermelons",
+      "Choice :: he took grapes because watermelons were too heavy for the long journey",
+      "King :: was playing with the princess and threw grapes at the farmer playfully",
+      "'Thank God!' :: if he had brought watermelons, they would have hurt",
+      "Source :: a Jataka tale"
+     ]
+    },
+    {
+     "id": "c3e-09",
+     "book": "santoor",
+     "no": 9,
+     "title": "Madhu's Wish",
+     "section": "Unit 3: Good Food",
+     "topics": [
+      "Story",
+      "Food",
+      "Words",
+      "Values"
+     ],
+     "summary": "Madhu shares his lunch with an old man and is granted a wish from a banyan tree. He wishes for food only, gets hiccups and finds there is no water — and learns that nothing can replace water.",
+     "keyPoints": [
+      "Madhu :: loved food; ate lunch under a banyan tree every day",
+      "Kindness :: he shared his food with an old man",
+      "Wish :: 'Let me have different types of food. Nothing else.'",
+      "Problem :: he got hiccups but there was no water; sharbat, kheer and badam milk did not help",
+      "Lesson :: no other drink can replace water"
+     ]
+    },
+    {
+     "id": "c3e-10",
+     "book": "santoor",
+     "no": 10,
+     "title": "Night",
+     "section": "Unit 4: The Sky",
+     "topics": [
+      "Poem: Night",
+      "Words",
+      "Rhyming words",
+      "Science around us",
+      "Picture reading",
+      "Sky"
+     ],
+     "summary": "Picture reading of a street, and the poem 'Night' — the child wonders where the bright Sun goes at night, sleeps, and wakes to see the Sun shining again.",
+     "keyPoints": [
+      "Sun at night :: it sinks behind a distant hill",
+      "Night :: the world grows dark and still",
+      "Morning :: 'until the day begins to peep' — the Sun shines again",
+      "Two dustbins :: green for wet waste, blue for dry waste",
+      "White stick :: used by a person who cannot see"
+     ]
+    },
+    {
+     "id": "c3e-11",
+     "book": "santoor",
+     "no": 11,
+     "title": "Chanda Mama Counts the Stars",
+     "section": "Unit 4: The Sky",
+     "topics": [
+      "Story",
+      "Numbers",
+      "Words",
+      "Values"
+     ],
+     "summary": "Chanda Mama tries to count the stars every night but falls asleep or forgets the count. The Sun tells him the number of stars equals the number of lovely children — and Chanda Mama smiles happily.",
+     "keyPoints": [
+      "The Moon's shape :: at times round as a circle, at times different",
+      "Problem :: Chanda Mama kept forgetting his count and fell asleep",
+      "Helper :: the Sun",
+      "Sun's answer :: the number of stars equals the number of lovely children",
+      "Ending :: the Moon looks at the stars and children and smiles"
+     ]
+    },
+    {
+     "id": "c3e-12",
+     "book": "santoor",
+     "no": 12,
+     "title": "Chandrayaan",
+     "section": "Unit 4: The Sky",
+     "topics": [
+      "Story",
+      "Chandrayaan",
+      "Words"
+     ],
+     "summary": "Curious Rani wonders how far the Moon is. When India's Chandrayaan lands on the Moon, she and her brother Pratik visit scientist Nandini Aunty, who explains rockets and the Chandrayaan mission.",
+     "keyPoints": [
+      "Rani :: a curious girl who asked many questions",
+      "Pratik :: Rani's elder brother — 'Look Rani, India is on the Moon!'",
+      "Nandini Aunty :: Vivaan's mother, a scientist",
+      "Chandrayaan :: Chandra = Moon, Yaan = vehicle",
+      "Dates :: launched 14 July 2023, landed on the Moon 23 August 2023",
+      "Rocket :: the vehicle used to reach the Moon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evs",
+   "name": "EVS",
+   "icon": "🌱",
+   "color": "#2fa36b",
+   "books": [
+    {
+     "id": "oww",
+     "title": "Our Wondrous World"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c3v-01",
+     "book": "oww",
+     "no": 1,
+     "title": "Family and Friends",
+     "section": "Unit 1: Our Families and Communities",
+     "topics": [
+      "Bela's family",
+      "Games",
+      "Pets",
+      "Relations",
+      "Types of families",
+      "Rain song",
+      "Family time"
+     ],
+     "summary": "Bela's family — playing, singing and laughing together; family members and what we call them; pets as family; families big and small.",
+     "keyPoints": [
+      "Bela's family :: brothers Banku and little Bishu, parents, Dadiji and Dadaji, and their dog Shiru",
+      "Family time :: games like chhupan-chhupai (hide and seek), antakshari, snakes and ladders",
+      "Relations :: Mausi = mother's sister, Chacha = father's brother, Mama = mother's brother, Bua/Atya = father's sister",
+      "Families :: some are big, some are small — we love them all",
+      "Pets :: are family members; never hurt them"
+     ]
+    },
+    {
+     "id": "c3v-02",
+     "book": "oww",
+     "no": 2,
+     "title": "Going to the Mela",
+     "section": "Unit 1: Our Families and Communities",
+     "topics": [
+      "Going to the mela",
+      "Safety",
+      "Tickets",
+      "At the mela",
+      "Transport",
+      "Community"
+     ],
+     "summary": "Nita's and Radha's families, neighbours and relatives go together to a mela by bus — preparing, travelling safely, and what we find at a mela.",
+     "keyPoints": [
+      "Travel :: they took bus number 401; Mohan Chacha came by train, city bus and autorickshaw",
+      "Elders :: Dadiji got the seat reserved for older people",
+      "Tickets :: 'Five full and four half tickets' — half tickets are for children",
+      "Bus safety :: sit in your seat; don't put hands or head out of the window",
+      "At the mela :: map of stalls, ambulance, police jeep, fire engine and a Lost and Found booth"
+     ]
+    },
+    {
+     "id": "c3v-03",
+     "book": "oww",
+     "no": 3,
+     "title": "Celebrating Festivals",
+     "section": "Unit 1: Our Families and Communities",
+     "topics": [
+      "Rishi's trip",
+      "Flowers",
+      "Festivals",
+      "Food",
+      "Seasons",
+      "Road signs",
+      "Relations"
+     ],
+     "summary": "Rishi from Jammu visits his Mama's village in the Himalayas in spring — tulips, buransh flowers, festivals of spring like the flower festival and Vishu, road safety signs on the way.",
+     "keyPoints": [
+      "Rishi's trip :: from Jammu to his Mama's village near the mountains, by bus on roads with hairpin turns",
+      "Tulip :: flower shown by Nonikaa; Kashmir has a tulip festival",
+      "Buransh :: red rhododendron flowers placed at doorsteps with mustard flowers in a spring festival (Phool Dei)",
+      "Vishu :: Kerala's new-year festival with yellow amaltas flowers (Vishu Kani)",
+      "Haakh :: a Kashmiri leafy vegetable eaten with rice",
+      "Road signs :: No Parking, No Horn, School Ahead, Speed Breaker, Men at Work"
+     ]
+    },
+    {
+     "id": "c3v-04",
+     "book": "oww",
+     "no": 4,
+     "title": "Getting to Know Plants",
+     "section": "Unit 2: Life Around Us",
+     "topics": [
+      "Parts of a plant",
+      "Needs of plants",
+      "Types of plants",
+      "Uses of plants",
+      "Parts we eat",
+      "Caring for plants"
+     ],
+     "summary": "Getting to know plants around us — their parts, shapes and sizes of leaves, flowers and fruits, what plants need to grow, and how we use and care for them.",
+     "keyPoints": [
+      "Parts of a plant :: root, stem, leaf, flower, fruit, seed",
+      "Plants need :: sunlight, water, air and soil to grow",
+      "Types :: big trees, shrubs (bushes), small herbs, climbers and creepers",
+      "Uses :: food, shade, wood, medicines, flowers",
+      "Care :: water plants, don't pluck leaves and flowers unnecessarily"
+     ]
+    },
+    {
+     "id": "c3v-05",
+     "book": "oww",
+     "no": 5,
+     "title": "Plants and Animals Live Together",
+     "section": "Unit 2: Life Around Us",
+     "topics": [
+      "Animal homes",
+      "Animals help plants",
+      "Plants help animals",
+      "Animal food",
+      "Living together"
+     ],
+     "summary": "Plants and animals live together and help each other — animals use plants for food and shelter, birds and insects help plants; animals around us, their food and homes.",
+     "keyPoints": [
+      "Shelter :: birds build nests in trees; squirrels live in tree holes",
+      "Food :: cows and goats eat grass and leaves; bees drink nectar",
+      "Animals help plants :: bees and butterflies carry pollen; birds spread seeds; earthworms make soil soft",
+      "Homes of animals :: nest, burrow, hive, kennel, stable, shed",
+      "Harmony :: soil, plants and animals depend on one another"
+     ]
+    },
+    {
+     "id": "c3v-06",
+     "book": "oww",
+     "no": 6,
+     "title": "Living in Harmony",
+     "section": "Unit 2: Life Around Us",
+     "topics": [
+      "Kindness",
+      "Wild and domestic",
+      "Balance in nature",
+      "Animals far away"
+     ],
+     "summary": "Living in harmony — we are connected to plants and animals near and far; we must be kind to all living beings, care for them and keep nature in balance.",
+     "keyPoints": [
+      "Kindness :: give water and grain to birds; never tease or hurt animals",
+      "Near and far :: some animals live near our homes (sparrow, dog), some far away (tiger, elephant, camel)",
+      "Wild and domestic :: pets and farm animals live with us; wild animals live in forests",
+      "Balance :: cutting trees takes away homes and food of animals",
+      "Care :: plant trees, keep water for animals in summer"
+     ]
+    },
+    {
+     "id": "c3v-07",
+     "book": "oww",
+     "no": 7,
+     "title": "Water — A Precious Gift",
+     "section": "Unit 3: Gifts of Nature",
+     "topics": [
+      "Rain",
+      "Sources of water",
+      "Clean water",
+      "Saving water",
+      "Uses of water",
+      "Water"
+     ],
+     "summary": "Rain gives us the precious gift of water. We observe rain, store water, keep it clean, use it in many ways and save it.",
+     "keyPoints": [
+      "Riddle :: what comes down but never goes up? — rain",
+      "Clues for rain :: dark clouds, cool wind, birds flying low",
+      "Sources :: rain fills ponds, lakes, rivers, wells and tanks",
+      "Clean water :: filter or boil water before drinking; cover stored water",
+      "Save water :: turn off taps, use a bucket not a running hose, harvest rainwater"
+     ]
+    },
+    {
+     "id": "c3v-08",
+     "book": "oww",
+     "no": 8,
+     "title": "Food We Eat",
+     "section": "Unit 3: Gifts of Nature",
+     "topics": [
+      "Why we eat",
+      "Sources of food",
+      "Tastes",
+      "Healthy food"
+     ],
+     "summary": "Why we eat — food gives energy and keeps us healthy. Food comes from plants and animals, has different tastes, and a balanced diet like Shirin's helps us grow strong.",
+     "keyPoints": [
+      "Why eat :: food gives energy to work and play and helps us grow",
+      "Sources :: plants (fruits, vegetables, grains, dal) and animals (milk, eggs, honey)",
+      "Six tastes :: sweet, salty, sour, spicy, bitter, astringent — chhappan bhog has 56 dishes",
+      "Healthy food :: fresh fruits, vegetables, dal, roti, milk; less junk food",
+      "Shirin the runner :: eats healthy food to run fast"
+     ]
+    },
+    {
+     "id": "c3v-09",
+     "book": "oww",
+     "no": 9,
+     "title": "Staying Healthy and Happy",
+     "section": "Unit 3: Gifts of Nature",
+     "topics": [
+      "Cleanliness habits",
+      "Daily routine",
+      "Clean surroundings",
+      "Happy mind"
+     ],
+     "summary": "Good habits keep our bodies and minds healthy and happy — personal cleanliness, a daily routine, drinking water, sleep, exercise and clean surroundings.",
+     "keyPoints": [
+      "Brush :: twice a day — after waking up and before bed",
+      "Hands :: wash with soap before eating and after using the toilet",
+      "Water :: drink 6–8 glasses a day",
+      "Sleep :: at least 8 hours",
+      "Play and exercise :: keep the body fit and the mind happy",
+      "Nails :: keep them trimmed and clean"
+     ]
+    },
+    {
+     "id": "c3v-10",
+     "book": "oww",
+     "no": 10,
+     "title": "This World of Things",
+     "section": "Unit 4: Things Around Us",
+     "topics": [
+      "Transparent and opaque",
+      "Materials",
+      "Natural and man-made"
+     ],
+     "summary": "Things around us are made of different materials — wood, metal, glass, plastic, clay, cloth, paper. Some come from nature, some are made by people. Materials can be transparent, translucent or opaque.",
+     "keyPoints": [
+      "Materials :: wood, metal, glass, plastic, clay, cloth, paper, rubber",
+      "Natural vs man-made :: wood and clay come from nature; plastic is made by people",
+      "Transparent :: you can see through it — glass",
+      "Opaque :: you cannot see through it — wood",
+      "Translucent :: you can see through only partly — butter paper, frosted glass",
+      "Glass :: is mostly made of sand"
+     ]
+    },
+    {
+     "id": "c3v-11",
+     "book": "oww",
+     "no": 11,
+     "title": "Making Things",
+     "section": "Unit 4: Things Around Us",
+     "topics": [
+      "Potter",
+      "Clay things",
+      "Houses",
+      "Safety"
+     ],
+     "summary": "How things are made — a potter's family makes pots from clay on a wheel and bakes them in a kiln; houses are built with natural materials; we follow safety rules while making things.",
+     "keyPoints": [
+      "Potter :: wets and kneads clay, shapes it on a spinning wheel",
+      "Kiln :: the potter's very hot oven that bakes the pots",
+      "Clay things :: pot (matka), kulhad (cup), gullak (piggy bank), diya, birdbath",
+      "Houses :: made of mud, bamboo, stone, bricks, wood — depending on the place",
+      "Safety :: be careful with sharp tools and fire; take an adult's help"
+     ]
+    },
+    {
+     "id": "c3v-12",
+     "book": "oww",
+     "no": 12,
+     "title": "Taking Charge of Waste",
+     "section": "Unit 4: Things Around Us",
+     "topics": [
+      "Sorting waste",
+      "Reduce, reuse, recycle",
+      "Composting",
+      "Clean surroundings"
+     ],
+     "summary": "Everyday activities create waste. We must put waste in dustbins, separate wet and dry waste, reduce, reuse and recycle, and keep our homes and neighbourhood clean.",
+     "keyPoints": [
+      "Wet waste :: peels, leftover food — green dustbin; can become compost",
+      "Dry waste :: paper, plastic, tins, glass — blue dustbin",
+      "Reduce, Reuse, Recycle :: use less, use again, make new things from old",
+      "Reuse ideas :: old newspaper or cloth for gift wrapping, jars as pen stands",
+      "National Cleanliness Day :: children clean parks and streets together"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindi",
+   "name": "Hindi",
+   "nameLocal": "हिंदी",
+   "icon": "🪔",
+   "color": "#c2410c",
+   "language": true,
+   "books": [
+    {
+     "id": "veena",
+     "title": "वीणा"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "c3h-01",
+     "book": "veena",
+     "no": 1,
+     "title": "सीखो",
+     "section": "इकाई 1: हमारा पर्यावरण",
+     "topics": [
+      "कविता",
+      "शब्द"
+     ],
+     "summary": "श्रीनाथ सिंह की कविता — प्रकृति की हर चीज़ से कुछ अच्छा सीखो: फूलों से हँसना, भौंरों से गाना, झुकी डालियों से विनम्रता।",
+     "keyPoints": [
+      "फूलों से :: हँसना",
+      "भौंरों से :: गाना",
+      "झुकी डालियों से :: शीश झुकाना (विनम्र रहना)",
+      "सूरज की किरणों से :: जगना और जगाना",
+      "दीपक से :: अँधेरा दूर करना",
+      "जलधारा से :: जीवन में आगे बढ़ना",
+      "कवि :: श्रीनाथ सिंह"
+     ]
+    },
+    {
+     "id": "c3h-02",
+     "book": "veena",
+     "no": 2,
+     "title": "चींटी",
+     "section": "इकाई 1: हमारा पर्यावरण",
+     "topics": [
+      "कविता",
+      "आसपास",
+      "शब्द"
+     ],
+     "summary": "प्रकाश मनु की कविता — छोटी-सी चींटी हर पल मेहनत करती है, धूप हो या वर्षा दाना चुनकर लाती है और कभी नहीं घबराती।",
+     "keyPoints": [
+      "कवि :: प्रकाश मनु",
+      "चींटी :: हर पल चलती, श्रम का राग सुनाती",
+      "धूप हो या वर्षा :: दाना चुनकर लाती",
+      "छोटा तन, बड़े इरादे :: कभी नहीं घबराती, पर्वत पर चढ़ जाती",
+      "सीख :: मेहनत ही पूजा है"
+     ]
+    },
+    {
+     "id": "c3h-03",
+     "book": "veena",
+     "no": 3,
+     "title": "कितने पैर?",
+     "section": "इकाई 1: हमारा पर्यावरण",
+     "topics": [
+      "पैरों की संख्या",
+      "कंगारू"
+     ],
+     "summary": "कक्षा में बातचीत — जीवों के पैरों की संख्या शून्य से कई सौ तक होती है: केंचुए के पैर नहीं, चिड़ियाँ द्विपाद, कंगारू, चार पैर वाले पशु, छह पैर वाले कीट।",
+     "keyPoints": [
+      "केंचुआ :: पैर नहीं होते, पेट के बल सरकता है",
+      "द्विपाद :: दो पैरों वाले — मनुष्य और सारी चिड़ियाँ",
+      "कंगारू :: ऑस्ट्रेलिया का पशु, पेट पर थैली, दो पैरों पर कूदकर चलता है",
+      "चतुष्पाद :: चार पैर — गाय, भैंस, कुत्ता, घोड़ा",
+      "कीट :: चींटी के छह पैर",
+      "मकड़ी :: आठ पैर"
+     ]
+    },
+    {
+     "id": "c3h-04",
+     "book": "veena",
+     "no": 4,
+     "title": "बया हमारी चिड़िया रानी!",
+     "section": "इकाई 1: हमारा पर्यावरण",
+     "topics": [
+      "कविता",
+      "घर",
+      "शब्द"
+     ],
+     "summary": "महादेवी वर्मा की कविता — बया तिनकों से ऊँची डाली पर महल-सा घोंसला बनाती है; बच्चे उसे दाना-पानी देने और उसके बच्चों की देखभाल का वादा करते हैं।",
+     "keyPoints": [
+      "कवयित्री :: महादेवी वर्मा",
+      "बया का घर :: तिनकों से बना, ऊँची डाली पर लटकता घोंसला",
+      "बच्चों का वादा :: आँगन को दानों से भर देंगे, हौज में ठंडा पानी भरेंगे",
+      "बच्चों की निगरानी :: बारी-बारी से करेंगे",
+      "अंत :: पंख निकलने पर बच्चे उड़ जाएँगे — 'तू मत रोना चिड़िया रानी'"
+     ]
+    },
+    {
+     "id": "c3h-05",
+     "book": "veena",
+     "no": 5,
+     "title": "आम का पेड़",
+     "section": "इकाई 1: हमारा पर्यावरण",
+     "topics": [
+      "कहानी",
+      "पेड़ के भाग",
+      "शब्द"
+     ],
+     "summary": "सौरभ मीठे आम की गुठली बगीचे में बोता है। कुछ दिन बाद लाल कोंपलों वाला पौधा निकलता है। पिताजी बताते हैं कि पेड़ बनने में चार-पाँच वर्ष लगेंगे; सौरभ उसकी देखभाल का निश्चय करता है।",
+     "keyPoints": [
+      "आम किसने भेजे :: सौरभ के चाचाजी ने, अपने बगीचे से",
+      "सौरभ ने बोया :: आम की गुठली",
+      "पौधा :: लाल-लाल कोंपलों वाला, हलकी वर्षा के दिन दिखा",
+      "प्रिया :: सौरभ की छोटी बहन",
+      "पिताजी :: पेड़ बनने में चार-पाँच वर्ष लगेंगे",
+      "सीख :: धैर्य रखो और पौधों की देखभाल करो"
+     ]
+    },
+    {
+     "id": "c3h-06",
+     "book": "veena",
+     "no": 6,
+     "title": "बीरबल की खिचड़ी",
+     "section": "इकाई 2: हमारे मित्र",
+     "topics": [
+      "कहानी",
+      "शब्द"
+     ],
+     "summary": "एक व्यक्ति सर्दी में रातभर यमुना के ठंडे पानी में खड़ा रहा, पर अकबर ने इनाम नहीं दिया क्योंकि उसने महल का दीपक देखा था। बीरबल ने दूर टँगी हाँडी में खिचड़ी पकाने का नाटक कर बादशाह को उनकी भूल समझाई।",
+     "keyPoints": [
+      "बीरबल :: अकबर के दरबार के चतुर विद्वान",
+      "शर्त :: सारी रात यमुना के ठंडे पानी में खड़ा रहना — इनाम थैलीभर मोहरें",
+      "अकबर का तर्क :: दीपक की गरमी से वह सर्दी से बचा",
+      "बीरबल की खिचड़ी :: ऊँची टँगी हाँडी, नीचे दूर जलती आग — खिचड़ी कैसे पकेगी?",
+      "अंत :: अकबर को भूल समझ आई, व्यक्ति को इनाम मिला"
+     ]
+    },
+    {
+     "id": "c3h-07",
+     "book": "veena",
+     "no": 7,
+     "title": "मित्र को पत्र",
+     "section": "इकाई 2: हमारे मित्र",
+     "topics": [
+      "पत्र",
+      "असम",
+      "खेल"
+     ],
+     "summary": "रूपम अपने मित्र अभिषेक को गुवाहाटी (नाना-नानी के घर) से पत्र लिखता है — ब्रह्मपुत्र नदी, माजुली द्वीप, सत्रिया नृत्य, कामाख्या मंदिर, उमानंद मंदिर और खेलने का महत्व।",
+     "keyPoints": [
+      "पत्र लिखने वाला :: रूपम; पाने वाला :: मित्र अभिषेक",
+      "गुवाहाटी :: पूर्वोत्तर का प्रवेश-द्वार, ब्रह्मपुत्र नदी के तट पर",
+      "माजुली :: नदी में स्थित भारत का सबसे बड़ा द्वीप",
+      "सत्रिया :: असम का शास्त्रीय नृत्य",
+      "कामाख्या देवी मंदिर :: नीलांचल पर्वत पर",
+      "नानी की सीख :: स्वस्थ तन में ही स्वस्थ मन रहता है"
+     ]
+    },
+    {
+     "id": "c3h-08",
+     "book": "veena",
+     "no": 8,
+     "title": "चतुर गीदड़",
+     "section": "इकाई 2: हमारे मित्र",
+     "topics": [
+      "एकांकी",
+      "शब्द"
+     ],
+     "summary": "एकांकी — भूखा मगरमच्छ गीदड़ को पकड़ने के लिए मरने का नाटक करता है और कछुआ रोने का बहाना करता है। चतुर गीदड़ कहता है कि मरे मगरमच्छ की पूँछ हिलती है — मगरमच्छ पूँछ हिलाता है और गीदड़ भागकर बच जाता है।",
+     "keyPoints": [
+      "स्थान :: तालाब का किनारा",
+      "मगरमच्छ :: तालाब की सारी मछलियाँ खा चुका था, भूखा था",
+      "कछुआ :: मगरमच्छ का मित्र, गीदड़ को बुलाने गया",
+      "चाल :: मगरमच्छ साँस रोककर मरा हुआ-सा पड़ा रहा",
+      "गीदड़ की चतुराई :: 'मरने पर मगरमच्छ की पूँछ हिलती रहती है'",
+      "अंत :: मगरमच्छ ने पूँछ हिलाई, गीदड़ समझ गया और भाग गया"
+     ]
+    },
+    {
+     "id": "c3h-09",
+     "book": "veena",
+     "no": 9,
+     "title": "प्रकृति पर्व — फूलदेई",
+     "section": "इकाई 2: हमारे मित्र",
+     "topics": [
+      "फूलदेई",
+      "शब्द",
+      "त्योहार"
+     ],
+     "summary": "उत्तराखंड का बाल पर्व फूलदेई — जानकी और उसके मित्र (फुलारी) बुरांस, फ्योंली के फूल चुनकर हर घर की देहली पर फूल और अक्षत डालते और शुभकामना का गीत गाते हैं।",
+     "keyPoints": [
+      "फूलदेई :: उत्तराखंड का त्योहार, बच्चों द्वारा मनाया जाता है — 'बाल पर्व'",
+      "कब :: चैत्र मास की संक्रांति — हिंदू नववर्ष का पहला महीना",
+      "वसंत :: फूलदेई वसंत ऋतु के आगमन का प्रतीक",
+      "फूल :: बुरांस, फ्योंली",
+      "फुलारी :: फूल डालने वाली बच्चों की टोली",
+      "इजा :: माँ (कुमाऊँनी में)"
+     ]
+    },
+    {
+     "id": "c3h-10",
+     "book": "veena",
+     "no": 10,
+     "title": "रस्साकशी",
+     "section": "इकाई 3: आओ खेलें",
+     "topics": [
+      "सुनो भई गप्प",
+      "रस्साकशी",
+      "खेल"
+     ],
+     "summary": "मज़ेदार गप्प-कविता 'सुनो भई गप्प' (उलटी-पुलटी बातें) और खेल-गीत 'रस्साकशी' — 'ज़ोर लगाओ, हेई सा!' — टीम मिलकर रस्सा खींचती है।",
+     "keyPoints": [
+      "सुनो भई गप्प :: उलटी-पुलटी मज़ेदार बातें — 'नाव में नदिया डूबी जाए'",
+      "गप्प की बातें :: चींटी ने सिर पर रेल धर ली, गधा खजूर पर चढ़ा, ऊँट खाट पर सोए",
+      "रस्साकशी :: दो टीमें रस्सा दोनों ओर पकड़कर खींचती हैं",
+      "खेल-गीत :: 'ज़ोर लगाओ, हेई सा!'",
+      "सीख :: मिलकर ज़ोर लगाने से जीत मिलती है"
+     ]
+    },
+    {
+     "id": "c3h-11",
+     "book": "veena",
+     "no": 11,
+     "title": "एक जादुई पिटारा",
+     "section": "इकाई 3: आओ खेलें",
+     "topics": [
+      "कविता",
+      "तुकांत शब्द",
+      "खेती"
+     ],
+     "summary": "मज़ेदार कविता — पिटारे से गप्पू गोला निकला, कठपुतली बनकर नाचा; फिर नौ सौ ऊँट, सुपारी में नौ मन आटा, नारियल से घोड़ा, बारह छेद वाला गुब्बारा, इंजन से दो भैंसे… एक कल्पना की कड़ी।",
+     "keyPoints": [
+      "पिटारे से :: गप्पू गोला निकला",
+      "सुतली बाँधी :: गोला कठपुतली बनकर नाचने लगा",
+      "कठपुतली के खूँट से :: नौ सौ ऊँट",
+      "सुपारी काटी :: नौ मन आटा",
+      "नारियल फोड़ा :: घोड़ा निकला",
+      "गुब्बारे में :: बारह छेद",
+      "इंजन धोया :: दो भैंसे निकले, खेत जोता — बारह सौ सेर नाज"
+     ]
+    },
+    {
+     "id": "c3h-12",
+     "book": "veena",
+     "no": 12,
+     "title": "अपना-अपना काम",
+     "section": "इकाई 4: अपना-अपना काम",
+     "topics": [
+      "कहानी",
+      "काम",
+      "शब्द"
+     ],
+     "summary": "पढ़ाई से थकी सिमरन मधुमक्खी या पेड़ बनना चाहती है, पर मधुमक्खियाँ और पेड़ बताते हैं कि उन्हें भी दिनभर मेहनत करनी पड़ती है। सिमरन समझ जाती है कि सबका अपना-अपना काम है।",
+     "keyPoints": [
+      "सिमरन :: बाग में बैठी स्कूल का काम कर रही थी, थक गई",
+      "मधुमक्खियाँ :: दिनभर उड़-उड़कर रस इकट्ठा करती हैं, पंख थक जाते हैं",
+      "पेड़ :: आराम से खड़ा नहीं रहता — फल देता है, धूप-वर्षा सहता है",
+      "सीख :: सबका अपना-अपना काम है; पढ़ना बच्चों का काम है"
+     ]
+    },
+    {
+     "id": "c3h-13",
+     "book": "veena",
+     "no": 13,
+     "title": "पेड़ों की अम्मा 'तिमक्का'",
+     "section": "इकाई 4: अपना-अपना काम",
+     "topics": [
+      "तिमक्का",
+      "पेड़",
+      "शब्द"
+     ],
+     "summary": "कर्नाटक की सालूमरदा तिमक्का — 'वृक्षमाता' — जिन्होंने 80 वर्षों से सड़कों के किनारे पेड़ लगाए; हुलिकल-कुदुर राजमार्ग पर लगभग 385 बरगद, कुल 8000 से अधिक पेड़; 2019 में पद्मश्री।",
+     "keyPoints": [
+      "तिमक्का :: 'अम्मा' और 'वृक्षमाता' के नाम से जानी जाती हैं",
+      "जन्म :: कर्नाटक के तुमकुरु ज़िले में",
+      "सालूमरदा :: कन्नड़ में 'पेड़ों की पंक्ति'",
+      "385 बरगद :: हुलिकल और कुदुर के बीच 45 किमी राजमार्ग पर",
+      "कुल पेड़ :: 8000 से अधिक",
+      "सम्मान :: 2019 में पद्मश्री; पति ने पूरा सहयोग दिया"
+     ]
+    },
+    {
+     "id": "c3h-14",
+     "book": "veena",
+     "no": 14,
+     "title": "किसान की होशियारी",
+     "section": "इकाई 4: अपना-अपना काम",
+     "topics": [
+      "कहानी",
+      "फ़सल",
+      "शब्द"
+     ],
+     "summary": "भालू किसान से फ़सल का हिस्सा माँगता है। किसान हर बार चतुराई से ऐसी फ़सल बोता है कि भालू को पत्ते या जड़ें ही मिलती हैं — आलू, गेहूँ और फिर गन्ना।",
+     "keyPoints": [
+      "पहली बार :: भालू — ऊपर की उपज मेरी; किसान ने आलू बोए — भालू को पत्ते मिले",
+      "दूसरी बार :: भालू — नीचे की उपज मेरी; किसान ने गेहूँ बोया — भालू को जड़ें मिलीं",
+      "तीसरी बार :: भालू — सबसे ऊपर और नीचे की मेरी; किसान ने गन्ना बोया — भालू को पत्ते और जड़ें",
+      "सीख :: बुद्धि से ताकत को हराया जा सकता है"
+     ]
+    },
+    {
+     "id": "c3h-15",
+     "book": "veena",
+     "no": 15,
+     "title": "भारत",
+     "section": "इकाई 5: हमारा देश",
+     "topics": [
+      "कविता",
+      "शब्द",
+      "हमारा देश"
+     ],
+     "summary": "सोहन लाल द्विवेदी की कविता — भारत हमें प्यारा है; हिमालय इसका मुकुट है, समुद्र इसके चरण धोता है, गंगा-यमुना की धारा जग को पवित्र करती है।",
+     "keyPoints": [
+      "कवि :: सोहन लाल द्विवेदी",
+      "मुकुट :: हिमालय — उत्तर में सबसे ऊँचा",
+      "चरण धोता :: समुद्र — दक्षिण में",
+      "नदियाँ :: गंगा, यमुना",
+      "भारत की संपदा :: अन्न, फूल, फल, जल, रत्न-जवाहर",
+      "हमारा कर्तव्य :: सदा देश का गुण गाएँ, उसका सुयश बढ़ाएँ"
+     ]
+    },
+    {
+     "id": "c3h-16",
+     "book": "veena",
+     "no": 16,
+     "title": "चंद्रयान (संवाद)",
+     "section": "इकाई 5: हमारा देश",
+     "topics": [
+      "संवाद",
+      "चंद्रयान",
+      "चाँद",
+      "शब्द"
+     ],
+     "summary": "कक्षा में अध्यापिका और बच्चों की बातचीत — चाँद कभी दिखता है कभी नहीं; रॉकेट से चाँद पर जा सकते हैं; भारत के चंद्रयान-1, 2, 3 और चंद्रयान-3 का चाँद पर उतरना।",
+     "keyPoints": [
+      "संवाद :: अध्यापिका और विद्यार्थियों के बीच",
+      "चाँद पर कैसे :: रॉकेट से",
+      "भारत के चंद्रयान :: चंद्रयान-1, 2 और 3",
+      "चंद्रयान-3 :: 23 अगस्त 2023 को चाँद पर उतरा",
+      "चंद्र + यान :: चाँद + वाहन"
+     ]
+    },
+    {
+     "id": "c3h-17",
+     "book": "veena",
+     "no": 17,
+     "title": "बोलने वाली माँद",
+     "section": "इकाई 5: हमारा देश",
+     "topics": [
+      "कहानी",
+      "शब्द"
+     ],
+     "summary": "पंचतंत्र की कहानी — भूखा सिंह खरनखर सियार दधिपुच्छ की माँद में छिप जाता है। सियार पैरों के निशान देखकर समझ जाता है और 'ऐ मेरी माँद!' पुकारता है; सिंह जवाब देता है और सियार भागकर बच जाता है।",
+     "keyPoints": [
+      "सिंह :: खरनखर — भूखा, शिकार न मिलने पर माँद में छिप गया",
+      "सियार :: दधिपुच्छ — माँद का मालिक",
+      "निशान :: पैरों के चिह्न माँद की ओर जाते थे, लौटने के नहीं",
+      "उपाय :: 'ऐ मेरी माँद' — माँद रोज़ बोलती है, ऐसा बहाना",
+      "अंत :: सिंह ने माँद बनकर जवाब दिया, सियार समझ गया और भाग गया",
+      "सीख :: सोच-समझकर काम करने से संकट टलता है"
+     ]
+    },
+    {
+     "id": "c3h-18",
+     "book": "veena",
+     "no": 18,
+     "title": "हम अनेक किंतु एक",
+     "section": "इकाई 5: हमारा देश",
+     "topics": [
+      "कविता",
+      "शब्द",
+      "तुकांत शब्द",
+      "हमारा देश"
+     ],
+     "summary": "द्वारिका प्रसाद माहेश्वरी की कविता — हम कई प्रदेशों के हैं, बोलियाँ और रूप-रंग अनेक हैं, पर देश एक है; हम सब भारतीय मिलकर कदम बढ़ाते हैं।",
+     "keyPoints": [
+      "कवि :: द्वारिका प्रसाद माहेश्वरी",
+      "अनेक :: प्रदेश, रूप-रंग, बोलियाँ, टोलियाँ, कंठ, राग",
+      "एक :: देश, भारतीय वेश, गीत-बोल, मातृभूमि, लक्ष्य",
+      "मूल भाव :: विविधता में एकता",
+      "चल रहे मिला कदम :: सब भारतीय एक साथ आगे बढ़ते हैं"
+     ]
+    }
+   ]
+  }
+ ]
+}

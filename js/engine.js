@@ -50,7 +50,8 @@
   }
 
   /* ---------------- Storage ---------------- */
-  const KEY = window.CBSE_USER ? "cbse8-prep-v1:" + window.CBSE_USER : "cbse8-prep-v1";
+  const PREFIX = String(SYL.class) === "8" ? "cbse8-prep-v1" : `cbse${SYL.class}-prep-v1`; // Class 8 keeps its original key
+  const KEY = window.CBSE_USER ? PREFIX + ":" + window.CBSE_USER : PREFIX;
   const defaults = () => ({
     settings: { name: "", theme: "auto", languages: { hindi: true, sanskrit: true }, dailyGoal: 20, parentPin: "" },
     attempts: [], tests: [], mistakes: {}, done: {}, exams: [], planDone: {}, badges: [], genQs: {}
@@ -228,7 +229,7 @@
     return Object.keys(days).sort().map((d) => ({ day: d, tasks: days[d] }));
   }
 
-  window.E = { DATA, SYL, subjects, subjectById, chapterById, qById, chapterQs, OBJECTIVE, WRITTEN, TYPE_NAMES, get S() { return S; }, save,
+  window.E = { KEY, DATA, SYL, subjects, subjectById, chapterById, qById, chapterQs, OBJECTIVE, WRITTEN, TYPE_NAMES, get S() { return S; }, save,
     grade, correctAnswerText, record, enabledSubjects, buildChapterTest, buildPattern, buildCustom, summarize, weakTopics,
     chapterProgress, subjectStats, dayCounts, streak, badgeStatus, checkNewBadges, buildPlan, generateFor, reset: () => { S = defaults(); save(); } };
 })();
