@@ -11,10 +11,11 @@
   "use strict";
   // --- managed by tools/users.js ---
   var USERS = [
-    {"id":"hiya","salt":"04bb6a1a5324637d3527bc29","hash":"331e87c5e87f688212c08263a7a4f8c859705f32832bcabcab24acf3ce696c6e"}
+    {"id":"hiya","salt":"04bb6a1a5324637d3527bc29","hash":"331e87c5e87f688212c08263a7a4f8c859705f32832bcabcab24acf3ce696c6e"},
+    {"id":"gella","salt":"f5fdece55aacc8c64aec6c98","hash":"4075ccb41a556aca2a0515113b72ff5401255a8425ed73a278669e16d45a2aea"}
   ];
   // ----------------------------------
-  var APP_VERSION = "6"; // bump on every release so browsers fetch fresh files
+  var APP_VERSION = "7"; // bump on every release so browsers fetch fresh files
   var ROUNDS = 20000;
   var KEY = "cbse8-session";
   var APP_SCRIPTS = ["data/bundle.js", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];
