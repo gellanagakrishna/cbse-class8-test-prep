@@ -21,6 +21,17 @@ const AR_OPTIONS = [
   "A is false, but R is true."
 ];
 const GEN_SEED = 20261209;
+// Banks authored with the correct option first: shuffle options (and their translations) the same way on every build.
+const SHUFFLE_SUBJECTS = new Set(["marathi"]);
+function shuffleOptions(q) {
+  if (q.type !== "mcq" || !Array.isArray(q.options) || typeof q.answer !== "number") return;
+  let h = 2166136261; for (const ch of q.id + q.question) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0;
+  const rnd = () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0), h / 4294967296);
+  const idx = q.options.map((_, i) => i);
+  for (let i = idx.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+  q.options = idx.map((i) => q.options[i]); q.answer = idx.indexOf(q.answer);
+  for (const t of Object.values(q.tr || {})) if (Array.isArray(t.o) && t.o.length === idx.length) t.o = idx.map((i) => t.o[i]);
+}
 
 function buildClass(DIR, OUT) {
 const syllabus = JSON.parse(fs.readFileSync(path.join(ROOT, DIR, "syllabus.json"), "utf8"));
@@ -73,6 +84,7 @@ for (const file of fs.readdirSync(qdir).filter((f) => f.endsWith(".json"))) {
       const tr = {};
       for (const [lang, byCh] of Object.entries(translations[bank.subject] || {})) if (byCh[chId] && byCh[chId][i] && !raw.gen) tr[lang] = byCh[chId][i];
       if (Object.keys(tr).length) q.tr = tr;
+      if (SHUFFLE_SUBJECTS.has(bank.subject)) shuffleOptions(q);
       questions.push(q);
     });
     counts[chId] = all.length;

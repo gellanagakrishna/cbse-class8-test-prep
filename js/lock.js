@@ -15,7 +15,7 @@
     {"id":"gella","salt":"f5fdece55aacc8c64aec6c98","hash":"4075ccb41a556aca2a0515113b72ff5401255a8425ed73a278669e16d45a2aea"}
   ];
   // ----------------------------------
-  var APP_VERSION = "11"; // bump on every release so browsers fetch fresh files
+  var APP_VERSION = "12"; // bump on every release so browsers fetch fresh files
   var ROUNDS = 20000;
   var KEY = "cbse8-session";
   var APP_SCRIPTS = ["BUNDLE", "js/util.js", "js/generators.js", "js/engine.js", "js/question-view.js", "js/app.js"];
